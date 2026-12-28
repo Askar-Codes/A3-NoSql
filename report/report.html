@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Assignment 3 — Event Ticketing — Balakhazy Askar, SE-2532</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #ffffff; }
+  body {
+    font-family: Calibri, "Segoe UI", Arial, sans-serif;
+    font-size: 10.1pt;
+    line-height: 1.33;
+    color: #2F3437;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 12mm 14mm 15mm 14mm;
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+    background: #ffffff;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  h1 {
+    font-size: 15.6pt;
+    line-height: 1.15;
+    color: #2E7D5B;
+    margin: 0 0 6pt 0;
+    padding-bottom: 3pt;
+    border-bottom: 1.1pt solid #C3C8CC;
+    letter-spacing: -0.1pt;
+  }
+  h2 {
+    font-size: 11.2pt;
+    line-height: 1.2;
+    color: #2F3437;
+    margin: 8pt 0 3pt 0;
+  }
+  h3 {
+    font-size: 10.2pt;
+    line-height: 1.2;
+    color: #2F3437;
+    margin: 6pt 0 2pt 0;
+  }
+  p { margin: 0 0 4.5pt 0; text-align: left; }
+  b, strong { color: #2F3437; }
+  .mono, code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.92em;
+  }
+  .small { font-size: 9.2pt; line-height: 1.28; }
+  .green { color: #2E7D5B; }
+  .terra { color: #B86442; }
+  .nowrap { white-space: nowrap; }
+
+  .tbl {
+    border: 0.65pt solid #C3C8CC;
+    border-radius: 6pt;
+    overflow: hidden;
+    margin: 2.5pt 0 4pt 0;
+    background: #FFFFFF;
+  }
+  table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 0;
+    font-size: 8.7pt;
+    line-height: 1.24;
+  }
+  thead tr { background: #2F3437; }
+  th {
+    background: transparent;
+    color: #FFFFFF;
+    font-weight: bold;
+    text-align: left;
+    border: none;
+    border-bottom: 2.2pt solid #2E7D5B;
+    box-shadow: 1.2pt 0 0 0 #2F3437, -1.2pt 0 0 0 #2F3437;
+    padding: 4.2pt 6pt;
+    vertical-align: bottom;
+  }
+  td {
+    border: none;
+    border-top: 0.5pt solid #C3C8CC;
+    padding: 3.8pt 6pt;
+    vertical-align: top;
+  }
+  tbody tr:first-child td { border-top: none; }
+  tbody tr:nth-child(even) { background: rgba(237, 239, 240, 0.55); }
+  tr { page-break-inside: avoid; break-inside: avoid; }
+  .tbl thead tr:first-child th:first-child { border-top-left-radius: 5.3pt; }
+  .tbl thead tr:first-child th:last-child { border-top-right-radius: 5.3pt; }
+  .tbl tbody tr:last-child td:first-child { border-bottom-left-radius: 5.3pt; }
+  .tbl tbody tr:last-child td:last-child { border-bottom-right-radius: 5.3pt; }
+
+  .ops th:first-child,
+  .ops td:first-child { text-align: center; }
+  .num {
+    display: inline-block;
+    width: 13pt;
+    height: 13pt;
+    line-height: 13pt;
+    border-radius: 50%;
+    background: #2F3437;
+    color: #FFFFFF;
+    font-size: 7.8pt;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle;
+  }
+  .num.top { background: #2E7D5B; }
+  .pill {
+    display: inline-block;
+    padding: 1.4pt 5.5pt;
+    border-radius: 999pt;
+    color: #FFFFFF;
+    font-size: 7.6pt;
+    font-weight: bold;
+    line-height: 1.15;
+    letter-spacing: 0.1pt;
+    text-align: center;
+  }
+  .pill.read { background: #2E7D5B; }
+  .pill.write { background: #B86442; }
+  .mono.nested {
+    display: inline-block;
+    padding-left: 7pt;
+    border-left: 1.2pt solid #2E7D5B;
+    line-height: 1.12;
+  }
+  .tbl-note { font-size: 8.3pt; color: #2F3437; margin: -1pt 0 5pt 0; line-height: 1.25; }
+
+  .figure { margin: 4pt 0 3pt 0; text-align: center; page-break-inside: avoid; }
+  .figure img { display: block; width: 100%; height: auto; margin: 0 auto; }
+  .caption {
+    font-size: 8.4pt;
+    line-height: 1.24;
+    color: #2F3437;
+    margin-top: 2.5pt;
+    text-align: center;
+  }
+
+  pre {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 8.25pt;
+    line-height: 1.25;
+    background: #EDEFF0;
+    border-left: 2.2pt solid #C3C8CC;
+    margin: 2.5pt 0 4pt 0;
+    padding: 4pt 6pt;
+    white-space: pre;
+    overflow: hidden;
+    color: #2F3437;
+  }
+  .qtitle {
+    font-size: 9.8pt;
+    font-weight: bold;
+    color: #2F3437;
+    margin: 6pt 0 2pt 0;
+  }
+  .qtitle .op { color: #2E7D5B; }
+
+  /* Relationship blocks: 3 questions, 3 answers, decision */
+  .rel { margin: 0 0 4.5pt 0; page-break-inside: avoid; }
+  .rel-head {
+    font-size: 9.9pt;
+    font-weight: bold;
+    color: #2F3437;
+    margin: 0 0 2pt 0;
+    line-height: 1.22;
+  }
+  .rel-head span { font-weight: normal; color: #2F3437; font-size: 9pt; }
+  .qa {
+    display: grid;
+    grid-template-columns: 34mm 1fr;
+    column-gap: 3mm;
+    font-size: 9.5pt;
+    line-height: 1.29;
+    margin: 0 0 1.2pt 0;
+  }
+  .qa .q { color: #2F3437; font-weight: bold; font-size: 9.1pt; }
+  .decision {
+    background: #EDEFF0;
+    border: 0.55pt solid #C3C8CC;
+    border-left: 2.6pt solid #2E7D5B;
+    color: #2E7D5B;
+    padding: 2.8pt 6pt;
+    margin: 2.2pt 0 0 0;
+    font-size: 9.5pt;
+    line-height: 1.3;
+  }
+  .decision b { color: #2E7D5B; }
+
+  .schema-block { margin: 0 0 3pt 0; page-break-inside: avoid; }
+  .schema-block h2 { margin-top: 6pt; }
+  .schema-block .tbl { margin-bottom: 2.2pt; }
+  .meta-line { font-size: 9pt; line-height: 1.28; margin: 0 0 2.2pt 0; }
+  .meta-line b { color: #2F3437; }
+
+  .ba-grid { display: flex; gap: 5mm; margin: 2pt 0 3pt 0; page-break-inside: avoid; }
+  .ba-col { flex: 1 1 0; min-width: 0; }
+  .ba-label {
+    font-size: 8.5pt;
+    font-weight: bold;
+    color: #2F3437;
+    text-transform: uppercase;
+    letter-spacing: 0.25pt;
+    margin: 0 0 1pt 0;
+  }
+  .ba-col pre { font-size: 8.25pt; line-height: 1.26; padding: 4pt 5.5pt; margin: 0; }
+  .pattern-block { margin-bottom: 7pt; page-break-inside: avoid; }
+  .pattern-block p { margin-bottom: 3.5pt; }
+  p.price b { color: #B86442; }
+
+  .samples-grid { display: flex; gap: 5.5mm; margin-top: 3pt; }
+  .samples-col { flex: 1 1 0; min-width: 0; }
+  .sample-title {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 8.9pt;
+    font-weight: bold;
+    color: #2F3437;
+    margin: 0 0 1.5pt 0;
+  }
+  .sample-title span { color: #2F3437; font-weight: normal; }
+  .samples-col pre {
+    font-size: 8.15pt;
+    line-height: 1.25;
+    padding: 3.8pt 5.5pt;
+    margin: 0 0 5pt 0;
+    border-left-width: 2pt;
+  }
+
+  .callout {
+    background: #EDEFF0;
+    border: 0.55pt solid #C3C8CC;
+    padding: 4.5pt 7pt;
+    margin: 4pt 0;
+    font-size: 9.3pt;
+    line-height: 1.3;
+  }
+  .callout b { color: #B86442; }
+  .conclusion {
+    background: #EDEFF0;
+    border: 0.55pt solid #C3C8CC;
+    border-left: 2.6pt solid #2E7D5B;
+    padding: 4.5pt 7pt;
+    margin: 5pt 0 4pt 0;
+    color: #2E7D5B;
+    font-size: 9.5pt;
+    line-height: 1.31;
+  }
+  .conclusion b { color: #2E7D5B; }
+  .keep { page-break-inside: avoid; }
+
+  /* Cover */
+  .cover {
+    width: 210mm;
+    height: 297mm;
+    padding: 26mm 24mm 20mm 24mm;
+    background: #ffffff;
+    color: #2F3437;
+    page-break-after: always;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .cover-kicker {
+    font-size: 9.5pt;
+    letter-spacing: 2pt;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #2E7D5B;
+    margin: 0 0 4mm 0;
+  }
+  .cover-rule { width: 26mm; height: 1.3mm; background: #2E7D5B; margin: 0 0 12mm 0; }
+  .cover-title {
+    font-size: 34pt;
+    line-height: 1.07;
+    font-weight: bold;
+    color: #2F3437;
+    margin: 0 0 5mm 0;
+    letter-spacing: -0.6pt;
+  }
+  .cover-sub { font-size: 14.5pt; color: #2F3437; font-weight: bold; }
+  .cover-topic {
+    margin-top: 42mm;
+    padding: 7mm 8mm;
+    background: #EDEFF0;
+    border-left: 2.2mm solid #2E7D5B;
+  }
+  .cover-label { font-size: 9pt; letter-spacing: 1.8pt; text-transform: uppercase; color: #2F3437; font-weight: bold; }
+  .cover-topic-name { font-size: 26pt; font-weight: bold; color: #2F3437; margin-top: 1.5mm; line-height: 1.1; }
+  .cover-meta {
+    margin-top: 24mm;
+    padding-top: 5mm;
+    border-top: 0.7pt solid #C3C8CC;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6mm 10mm;
+    font-size: 12pt;
+    font-weight: bold;
+  }
+  .cover-meta span {
+    display: block;
+    font-size: 8pt;
+    letter-spacing: 1.3pt;
+    text-transform: uppercase;
+    color: #2F3437;
+    font-weight: bold;
+    margin-bottom: 1mm;
+  }
+  .placeholder-note {
+    border: 1pt dashed #C3C8CC;
+    background: #EDEFF0;
+    padding: 6pt 8pt;
+    color: #2F3437;
+    font-size: 9.4pt;
+    line-height: 1.3;
+    margin-top: 4pt;
+  }
+  .placeholder-note b { color: #2F3437; }
+  .fill-line { display: block; border-bottom: 0.6pt solid #C3C8CC; height: 13pt; margin-top: 5pt; }
+</style>
+</head>
+<body>
+
+<!-- ===================== COVER ===================== -->
+<div class="cover">
+  <div class="cover-kicker">NoSQL · MongoDB</div>
+  <div class="cover-rule"></div>
+  <div class="cover-title">Data Modeling:<br>How to Think<br>in Documents</div>
+  <div class="cover-sub">Assignment 3 · Report</div>
+
+  <div class="cover-topic">
+    <div class="cover-label">Topic 12</div>
+    <div class="cover-topic-name">Event Ticketing</div>
+  </div>
+
+  <div class="cover-meta">
+    <div><span>Student</span>Balakhazy Askar</div>
+    <div><span>Group</span>SE-2532</div>
+    <div><span>Team</span>Worked alone</div>
+    <div><span>Course</span>NoSQL (MongoDB)</div>
+  </div>
+
+</div>
+
+<!-- ===================== PAGE 1: STEP 1 ===================== -->
+<div class="page">
+  <h1>Step 1. Evaluate the application workload</h1>
+
+  <p>The platform sells tickets for concerts, theatre and sports in Kazakhstan. Attendees browse published events by city and date, buy 1–10 tickets of one tier, and show their orders and codes at the entrance. Organizers publish events, set prices and limits, and check sales; staff validate codes. The business needs no overselling, fast event discovery and reliable order history. After one year it expects about 2,000 events, 100,000 attendees and 400,000 orders.</p>
+
+  <h2>Data size estimates</h2>
+    <div class="tbl">
+    <table>
+        <colgroup><col style="width:14%"><col style="width:8%"><col style="width:11%"><col style="width:20%"><col style="width:47%"></colgroup>
+        <thead><tr><th>Collection</th><th>Today</th><th>After 1 year</th><th>Size of one document</th><th>Reasoning</th></tr></thead>
+        <tbody>
+          <tr><td><b>venues</b></td><td>60</td><td>90</td><td>~0.3 KB</td><td>2–3 new venues per month (+30 per year); a short address and a capacity.</td></tr>
+          <tr><td><b>events</b></td><td>900</td><td>2,000</td><td>~1 KB (2–4 tiers); max ~2 KB (8 tiers)</td><td>Old events are kept. Venues grow from 60 to 90, so the yearly average is (60 + 90) / 2 = 75. 75 venues × 15 events = 1,125, rounded to 1,100 new events. 900 + 1,100 = 2,000. About 3 new events per day.</td></tr>
+          <tr><td><b>attendees</b></td><td>40,000</td><td>100,000</td><td>~0.3 KB</td><td>60,000 new buyers per year, about 165 per day.</td></tr>
+          <tr><td><b>orders</b></td><td>250,000</td><td>400,000</td><td>~0.8 KB average; &lt;1.2 KB with 10 tickets</td><td>150,000 new orders per year, about 410 per day, with peaks during popular sales. Each order has 1–10 tickets, 2.3 on average. Old orders are kept.</td></tr>
+        </tbody>
+      </table>
+  </div>
+  <p class="tbl-note">Table 1. Estimates, not exact numbers. TicketTier and Ticket are embedded, so they are counted inside events and orders.</p>
+
+  <p>The estimates agree: 400,000 orders × 2.3 tickets ≈ 920,000 tickets, about 460 per event across 2,000 events, which fits venues with 1,000–3,500 seats because many old events are not sold out. Total data is about 400,000 × 0.8 KB + 100,000 × 0.3 KB + 2,000 × 1 KB + 90 × 0.3 KB ≈ 350 MB before indexes. Orders are ~90% of it and get the most careful design.</p>
+
+  <h2>Operations ranked from most to least important</h2>
+    <div class="tbl ops">
+    <table>
+        <colgroup><col style="width:6%"><col style="width:25%"><col style="width:9.5%"><col style="width:20%"><col style="width:39.5%"></colgroup>
+        <thead><tr><th>#</th><th>Operation</th><th>Type</th><th>Frequency</th><th>Requirement</th></tr></thead>
+        <tbody>
+          <tr><td><span class="num top">1</span></td><td>Create an order for 1–10 tickets of one tier</td><td><span class="pill write">write</span></td><td>150k/year (≈410/day); peak 50/s</td><td>No overselling; durable (majority); &lt;300 ms; check and decrement the tier counter in one <span class="mono">updateOne</span></td></tr>
+          <tr><td><span class="num top">2</span></td><td>Browse published events by city and date</td><td><span class="pill read">read</span></td><td>peak 150/s</td><td>&lt;100 ms; current list; one indexed query, no join</td></tr>
+          <tr><td><span class="num top">3</span></td><td>Show an attendee's orders with event title, date and venue</td><td><span class="pill read">read</span></td><td>peak 20/s</td><td>Fresh own orders; &lt;150 ms; no <span class="mono">$lookup</span></td></tr>
+          <tr><td><span class="num">4</span></td><td>Show an event page with tiers and remaining counts</td><td><span class="pill read">read</span></td><td>peak 120/s</td><td>Current counts; &lt;80 ms; one document read</td></tr>
+          <tr><td><span class="num">5</span></td><td>Validate a ticket code at the entrance</td><td><span class="pill read">read</span></td><td>up to 15/s on event days</td><td>Fresh result; &lt;200 ms; unique code lookup</td></tr>
+          <tr><td><span class="num">6</span></td><td>Cancel an order and return its tickets</td><td><span class="pill write">write</span></td><td>≈1/s</td><td>Durable; stock returned exactly once; &lt;500 ms</td></tr>
+          <tr><td><span class="num">7</span></td><td>Show an organizer the sales summary for one event</td><td><span class="pill read">read</span></td><td>≈200/day</td><td>&lt;1 s; a few minutes of staleness is acceptable</td></tr>
+          <tr><td><span class="num">8</span></td><td>Publish an event with its venue and tiers</td><td><span class="pill write">write</span></td><td>≈3/day</td><td>Durable; &lt;500 ms; 1–8 tiers per event</td></tr>
+          <tr><td><span class="num">9</span></td><td>Register a new attendee</td><td><span class="pill write">write</span></td><td>≈165/day; peak 1/s</td><td>Durable; unique email; &lt;300 ms</td></tr>
+        </tbody>
+      </table>
+  </div>
+  <p class="tbl-note">Table 2. Ranking follows the damage if an operation is slow or wrong: money and trust (1), finding events (2), access to bought tickets (3), then supporting reads and rarer writes.</p>
+</div>
+
+<!-- ===================== PAGE 2: STEP 2A ===================== -->
+<div class="page">
+  <h1>Step 2. Map entities and relationships</h1>
+
+  <p>The ERD has six entities: Venue, Event, TicketTier, Attendee, Order and Ticket. Order resolves Attendee M:N Event into two 1:N relationships: one attendee places many orders, and one event receives many orders. TicketTier and Ticket are weak entities: they exist only with Event and Order.</p>
+
+  <div class="figure">
+    <img src="../docs/a3/ERD.png" alt="Conceptual ERD for Event Ticketing">
+    <div class="caption">Figure 1. Conceptual ERD. Cardinalities include typical counts. Attendee M : N Event is resolved through Order.</div>
+  </div>
+
+  <h2>Relationship decisions</h2>
+  <p class="small">Each relationship answers three questions: read together, queried by related data, changes often or independently.</p>
+
+  <div class="rel">
+    <div class="rel-head">1. Venue → Event <span>1:N; about 15 events per venue per year</span></div>
+    <div class="qa"><div class="q">Read together?</div><div>Yes. Event lists and pages need the venue name and city (ops 2, 4).</div></div>
+    <div class="qa"><div class="q">Queried by it?</div><div>Yes. Op 2 filters by <span class="mono">venue.city</span>; a copy keeps it a one-collection read.</div></div>
+    <div class="qa"><div class="q">Changes often?</div><div>No. Venues are shared and change rarely.</div></div>
+    <div class="decision"><b>Decision:</b> keep <span class="mono">venues</span> with <span class="mono">venueId</span>; embed <span class="mono">{venueId, name, city}</span> in the event (Extended Reference). A venue rename updates its events; this is rare.</div>
+  </div>
+
+  <div class="rel">
+    <div class="rel-head">2. Event → TicketTier <span>1:N; 1–8 tiers, usually 2–4</span></div>
+    <div class="qa"><div class="q">Read together?</div><div>Yes. The event page shows tiers, prices and remaining counts (op 4).</div></div>
+    <div class="qa"><div class="q">Queried by it?</div><div>No. Tiers are never listed without their event.</div></div>
+    <div class="qa"><div class="q">Changes often?</div><div>Yes, the remaining count changes on each order, but atomically with the limit check. This fits the event document.</div></div>
+    <div class="decision"><b>Decision:</b> embed <span class="mono">ticketTiers</span> in the event, cap 8 tiers.</div>
+  </div>
+
+  <div class="rel">
+    <div class="rel-head">3. Event → Order <span>1:N; 0..N orders, up to a few thousand, grows forever</span></div>
+    <div class="qa"><div class="q">Read together?</div><div>Only a snapshot: “my orders” needs the event title, date and venue (op 3).</div></div>
+    <div class="qa"><div class="q">Queried by it?</div><div>Yes. Ticket validation and sales summaries search orders by code, event and status (ops 5, 7).</div></div>
+    <div class="qa"><div class="q">Changes often?</div><div>Yes. Orders are created constantly and kept forever. An array in the event would be unbounded (16 MB limit).</div></div>
+    <div class="decision"><b>Decision:</b> keep <span class="mono">orders</span> separate with <span class="mono">event.eventId</span> and a copy of title, date and venue (Extended Reference).</div>
+  </div>
+</div>
+
+<!-- ===================== PAGE 3: STEP 2B ===================== -->
+<div class="page">
+  <div class="rel">
+    <div class="rel-head">4. Attendee → Order <span>1:N; 0..N orders, about 1–10 per active buyer</span></div>
+    <div class="qa"><div class="q">Read together?</div><div>“My orders” reads an attendee's orders together (op 3), but the profile does not need the full history.</div></div>
+    <div class="qa"><div class="q">Queried by it?</div><div>Yes. Op 3 filters orders by <span class="mono">attendeeId</span>.</div></div>
+    <div class="qa"><div class="q">Changes often?</div><div>Yes. Orders grow constantly; buyer details rarely change and are shared by all orders.</div></div>
+    <div class="decision"><b>Decision:</b> store <span class="mono">attendeeId</span> in the order; do not embed orders in the attendee (unbounded array). With Event–Order, this makes Attendee M:N Event through Order.</div>
+  </div>
+
+  <div class="rel">
+    <div class="rel-head">5. Order → Ticket <span>1:N; 1–10 tickets, average 2–3</span></div>
+    <div class="qa"><div class="q">Read together?</div><div>Yes. Tickets are shown and checked with their order (ops 3, 5).</div></div>
+    <div class="qa"><div class="q">Queried by it?</div><div>Yes. Op 5 searches by ticket code; <span class="mono">tickets.ticketCode</span> gets a unique multikey index.</div></div>
+    <div class="qa"><div class="q">Changes often?</div><div>No. Codes never change; tickets are created and cancelled with the order. The array is small.</div></div>
+    <div class="decision"><b>Decision:</b> embed <span class="mono">tickets</span> in the order, cap 10. More than 10 tickets means several orders.</div>
+  </div>
+
+  <div class="figure">
+    <img src="../docs/a3/CRD.png" alt="Collection Relationship Diagram for Event Ticketing">
+    <div class="caption">Figure 2. Collection Relationship Diagram (4 collections).</div>
+  </div>
+
+  <p>The CRD shows the MongoDB design: four collections. TicketTier is an array in <span class="mono">events</span>; Ticket is an array in <span class="mono">orders</span>. The lines use crow's foot notation: a fork means “many” (0..N) and a bar means “one”. Attendee–Event M:N needs no extra collection: each order points to one attendee and one event and holds the tier, price, quantity and tickets.</p>
+</div>
+
+<!-- ===================== PAGE 4: STEP 3A ===================== -->
+<div class="page">
+  <h1>Step 3. Finalize each collection</h1>
+  <p>All fields are required. “Allowed values” are checked by the application before a write. Samples use MongoDB Extended JSON, so <span class="mono">$oid</span> and <span class="mono">$date</span> keep their BSON types.</p>
+
+  <div class="schema-block">
+    <h2>3.1 <span class="mono">venues</span></h2>
+        <div class="tbl">
+      <table>
+            <colgroup><col style="width:22%"><col style="width:15%"><col style="width:9%"><col style="width:54%"></colgroup>
+            <thead><tr><th>Field</th><th>BSON type</th><th>Required</th><th>Allowed values / range / note</th></tr></thead>
+            <tbody>
+              <tr><td><span class="mono">_id</span></td><td>ObjectId</td><td>yes</td><td>Generated by MongoDB; unique.</td></tr>
+              <tr><td><span class="mono">name</span></td><td>String</td><td>yes</td><td>1–120 characters; unique together with <span class="mono">city</span>.</td></tr>
+              <tr><td><span class="mono">city</span></td><td>String</td><td>yes</td><td>2–60 characters; for example “Astana”.</td></tr>
+              <tr><td><span class="mono">address</span></td><td>String</td><td>yes</td><td>5–200 characters.</td></tr>
+              <tr><td><span class="mono">capacity</span></td><td>Int32</td><td>yes</td><td>100–50,000 seats; integer.</td></tr>
+            </tbody>
+          </table>
+    </div>
+    <p class="meta-line"><b>Operations and index.</b> Op 8 (venue lookup at publish). Unique index <span class="mono">{city: 1, name: 1}</span> stops duplicate venues in one city and speeds up the lookup.</p>
+    <p class="meta-line"><b>Growth check.</b> No arrays. About 90 documents after one year, ~0.3 KB each; the document does not grow.</p>
+  </div>
+
+  <div class="schema-block">
+    <h2>3.2 <span class="mono">events</span></h2>
+        <div class="tbl">
+      <table>
+            <colgroup><col style="width:27%"><col style="width:15%"><col style="width:9%"><col style="width:49%"></colgroup>
+            <thead><tr><th>Field</th><th>BSON type</th><th>Required</th><th>Allowed values / range / note</th></tr></thead>
+            <tbody>
+              <tr><td><span class="mono">_id</span></td><td>ObjectId</td><td>yes</td><td>Generated by MongoDB; unique.</td></tr>
+              <tr><td><span class="mono">title</span></td><td>String</td><td>yes</td><td>3–150 characters.</td></tr>
+              <tr><td><span class="mono">startsAt</span></td><td>Date</td><td>yes</td><td>Event date and time; in the future for a published event.</td></tr>
+              <tr><td><span class="mono">status</span></td><td>String</td><td>yes</td><td><span class="mono">published</span>, <span class="mono">cancelled</span> or <span class="mono">finished</span>.</td></tr>
+              <tr><td><span class="mono">venue</span></td><td>Object</td><td>yes</td><td>Small copy of the venue (Extended Reference).</td></tr>
+              <tr><td><span class="mono nested">venueId</span></td><td>ObjectId</td><td>yes</td><td>Reference to <span class="mono">venues._id</span>.</td></tr>
+              <tr><td><span class="mono nested">name</span></td><td>String</td><td>yes</td><td>1–120 characters; copy of the venue name.</td></tr>
+              <tr><td><span class="mono nested">city</span></td><td>String</td><td>yes</td><td>2–60 characters; copy of the venue city; used by op 2.</td></tr>
+              <tr><td><span class="mono">ticketTiers</span></td><td>Array of Object</td><td>yes</td><td>1–8 elements; <span class="mono">tierId</span> is unique inside the event.</td></tr>
+              <tr><td><span class="mono nested">tierId</span></td><td>String</td><td>yes</td><td>Lowercase code, 2–20 characters, for example <span class="mono">standard</span>.</td></tr>
+              <tr><td><span class="mono nested">name</span></td><td>String</td><td>yes</td><td>2–40 characters, for example “Standard”.</td></tr>
+              <tr><td><span class="mono nested">priceKzt</span></td><td>Int32</td><td>yes</td><td>0–10,000,000 tenge; integer.</td></tr>
+              <tr><td><span class="mono nested">totalTicketCount</span></td><td>Int32</td><td>yes</td><td>1–50,000; the sum of all tiers must not exceed the venue capacity at publish.</td></tr>
+              <tr><td><span class="mono nested">remainingTicketCount</span></td><td>Int32</td><td>yes</td><td>0–<span class="mono">totalTicketCount</span>; equals total at publish; decreases only when <span class="mono">remaining ≥ quantity</span>.</td></tr>
+            </tbody>
+          </table>
+    </div>
+    <p class="meta-line"><b>Operations and indexes.</b> Ops 1 (atomic decrement), 2 (city/status/date list), 4 (event page), 8 (insert). Index <span class="mono">{"venue.city": 1, status: 1, startsAt: 1}</span> for op 2; <span class="mono">_id</span> covers ops 1 and 4.</p>
+    <p class="meta-line"><b>Growth check.</b> <span class="mono">ticketTiers</span> is capped at 8, so one event stays under ~2 KB. The collection adds ~1,100 documents per year (~2,000 after one year); growth is between documents.</p>
+  </div>
+</div>
+
+<!-- ===================== PAGE 5: STEP 3B ===================== -->
+<div class="page">
+  <div class="schema-block">
+    <h2>3.3 <span class="mono">attendees</span></h2>
+        <div class="tbl">
+      <table>
+            <colgroup><col style="width:22%"><col style="width:15%"><col style="width:9%"><col style="width:54%"></colgroup>
+            <thead><tr><th>Field</th><th>BSON type</th><th>Required</th><th>Allowed values / range / note</th></tr></thead>
+            <tbody>
+              <tr><td><span class="mono">_id</span></td><td>ObjectId</td><td>yes</td><td>Generated by MongoDB; unique.</td></tr>
+              <tr><td><span class="mono">fullName</span></td><td>String</td><td>yes</td><td>2–100 characters.</td></tr>
+              <tr><td><span class="mono">email</span></td><td>String</td><td>yes</td><td>Valid email, lowercase, 2–254 characters; unique.</td></tr>
+              <tr><td><span class="mono">phone</span></td><td>String</td><td>yes</td><td>International format, 8–20 characters: <span class="mono">+</span>, digits and spaces.</td></tr>
+              <tr><td><span class="mono">createdAt</span></td><td>Date</td><td>yes</td><td>Account creation time; default is now.</td></tr>
+            </tbody>
+          </table>
+    </div>
+    <p class="meta-line"><b>Operations and index.</b> Op 9 (register); referenced by <span class="mono">orders.attendeeId</span> (op 3). Unique <span class="mono">{email: 1}</span> for op 9 and email lookup.</p>
+    <p class="meta-line"><b>Growth check.</b> No arrays; one document per buyer. 100,000 documents after one year, ~0.3 KB each (~30 MB). Orders live in <span class="mono">orders</span>.</p>
+  </div>
+
+  <div class="schema-block">
+    <h2>3.4 <span class="mono">orders</span></h2>
+        <div class="tbl">
+      <table>
+            <colgroup><col style="width:28%"><col style="width:15%"><col style="width:9%"><col style="width:48%"></colgroup>
+            <thead><tr><th>Field</th><th>BSON type</th><th>Required</th><th>Allowed values / range / note</th></tr></thead>
+            <tbody>
+              <tr><td><span class="mono">_id</span></td><td>ObjectId</td><td>yes</td><td>Generated by MongoDB; unique.</td></tr>
+              <tr><td><span class="mono">attendeeId</span></td><td>ObjectId</td><td>yes</td><td>Reference to <span class="mono">attendees._id</span>.</td></tr>
+              <tr><td><span class="mono">event</span></td><td>Object</td><td>yes</td><td>Reference plus a small copy (Extended Reference).</td></tr>
+              <tr><td><span class="mono nested">eventId</span></td><td>ObjectId</td><td>yes</td><td>Reference to <span class="mono">events._id</span>.</td></tr>
+              <tr><td><span class="mono nested">title</span></td><td>String</td><td>yes</td><td>3–150 characters; copy of the event title.</td></tr>
+              <tr><td><span class="mono nested">startsAt</span></td><td>Date</td><td>yes</td><td>Copy of the event start date.</td></tr>
+              <tr><td><span class="mono nested">venueName</span></td><td>String</td><td>yes</td><td>1–120 characters; copy of the venue name.</td></tr>
+              <tr><td><span class="mono nested">venueCity</span></td><td>String</td><td>yes</td><td>2–60 characters; copy of the venue city.</td></tr>
+              <tr><td><span class="mono">ticketTierId</span></td><td>String</td><td>yes</td><td>Code of the bought tier, 2–20 characters.</td></tr>
+              <tr><td><span class="mono">ticketTierName</span></td><td>String</td><td>yes</td><td>2–40 characters; tier name at purchase time.</td></tr>
+              <tr><td><span class="mono">unitPriceKzt</span></td><td>Int32</td><td>yes</td><td>0–10,000,000 tenge; price paid per ticket at purchase time.</td></tr>
+              <tr><td><span class="mono">quantity</span></td><td>Int32</td><td>yes</td><td>1–10; equals <span class="mono">tickets.length</span>.</td></tr>
+              <tr><td><span class="mono">totalPriceKzt</span></td><td>Int32</td><td>yes</td><td><span class="mono">quantity × unitPriceKzt</span>; 0–100,000,000 tenge.</td></tr>
+              <tr><td><span class="mono">status</span></td><td>String</td><td>yes</td><td><span class="mono">paid</span> or <span class="mono">cancelled</span>.</td></tr>
+              <tr><td><span class="mono">purchasedAt</span></td><td>Date</td><td>yes</td><td>Purchase time; default is now.</td></tr>
+              <tr><td><span class="mono">tickets</span></td><td>Array of Object</td><td>yes</td><td>1–10 elements; <span class="mono">tickets.length = quantity</span>.</td></tr>
+              <tr><td><span class="mono nested">ticketCode</span></td><td>String</td><td>yes</td><td>Format <span class="mono">XXXX-XXXX-XXXX</span>, uppercase letters/digits; unique across all orders.</td></tr>
+            </tbody>
+          </table>
+    </div>
+    <p class="meta-line"><b>Operations and indexes.</b> Ops 1 (insert after reservation), 3 (my orders), 5 (ticket check), 6 (cancel), 7 (sales summary). Indexes: <span class="mono">{attendeeId: 1, purchasedAt: -1}</span> for op 3; <span class="mono">{"event.eventId": 1, status: 1}</span> for op 7; unique multikey <span class="mono">{"tickets.ticketCode": 1}</span> for op 5; <span class="mono">_id</span> for ops 1 and 6.</p>
+    <p class="meta-line"><b>Growth check.</b> <span class="mono">tickets</span> is capped at 10 (average 2.3), so one order stays under ~1.2 KB. <span class="mono">orders</span> grows without limit: 400,000 documents (~320 MB) after one year. Old orders stay in their own collection.</p>
+  </div>
+
+  <div class="conclusion"><b>How cancellation keeps the limit safe.</b> Op 6 marks the order <span class="mono">cancelled</span> only if it is <span class="mono">paid</span> for this attendee (<span class="mono">{_id, attendeeId, status: "paid"}</span>). Only then does it add <span class="mono">+quantity</span> back to the tier. A repeated cancel changes nothing, so tickets are returned once.</div>
+</div>
+
+<!-- ===================== PAGE 6: SAMPLES ===================== -->
+<div class="page">
+  <h2 style="margin-top:0">3.5 Sample documents</h2>
+  <p class="small">These are the same documents as in <span class="mono">data/samples/</span>, in MongoDB Extended JSON. The sample order (3 Standard tickets) is already counted in the event's remaining stock (Standard: 1,700 − 486 = 1,214; VIP: 300 − 214 = 86).</p>
+
+  <div class="samples-grid">
+    <div class="samples-col">
+      <div class="sample-title">venues.json <span>— one venue</span></div>
+<pre>{
+  "_id": { "$oid": "67ce9c003d472cdb317f6b39" },
+  "name": "Astana Concert Hall",
+  "city": "Astana",
+  "address": "Turan Ave 55",
+  "capacity": 3500
+}</pre>
+
+      <div class="sample-title">attendees.json <span>— one buyer</span></div>
+<pre>{
+  "_id": { "$oid": "6ae854944e28790982cbfae1" },
+  "fullName": "Aigerim Sadykova",
+  "email": "aigerim.sadykova@example.com",
+  "phone": "+7 701 000 01 42",
+  "createdAt": { "$date": "2026-11-02T09:15:00Z" }
+}</pre>
+
+      <div class="sample-title">events.json <span>— embedded tiers, copied venue</span></div>
+<pre>{
+  "_id": { "$oid": "6b0e8c9030abae1fbc7e9165" },
+  "title": "Astana Spring Rock Fest 2027",
+  "startsAt": { "$date": "2027-04-18T14:00:00Z" },
+  "status": "published",
+  "venue": {
+    "venueId": { "$oid": "67ce9c003d472cdb317f6b39" },
+    "name": "Astana Concert Hall",
+    "city": "Astana"
+  },
+  "ticketTiers": [
+    {
+      "tierId": "standard",
+      "name": "Standard",
+      "priceKzt": 18000,
+      "totalTicketCount": 1700,
+      "remainingTicketCount": 1214
+    },
+    {
+      "tierId": "vip",
+      "name": "VIP",
+      "priceKzt": 45000,
+      "totalTicketCount": 300,
+      "remainingTicketCount": 86
+    }
+  ]
+}</pre>
+    </div>
+
+    <div class="samples-col">
+      <div class="sample-title">orders.json <span>— embedded tickets, copied event</span></div>
+<pre>{
+  "_id": { "$oid": "6b27b0f858cd4bd933947395" },
+  "attendeeId": { "$oid": "6ae854944e28790982cbfae1" },
+  "event": {
+    "eventId": { "$oid": "6b0e8c9030abae1fbc7e9165" },
+    "title": "Astana Spring Rock Fest 2027",
+    "startsAt": { "$date": "2027-04-18T14:00:00Z" },
+    "venueName": "Astana Concert Hall",
+    "venueCity": "Astana"
+  },
+  "ticketTierId": "standard",
+  "ticketTierName": "Standard",
+  "unitPriceKzt": 18000,
+  "quantity": 3,
+  "totalPriceKzt": 54000,
+  "status": "paid",
+  "purchasedAt": { "$date": "2026-12-20T10:42:00Z" },
+  "tickets": [
+    { "ticketCode": "SPR7-9K2M-4Q8D" },
+    { "ticketCode": "SPR7-7H3N-1V6C" },
+    { "ticketCode": "SPR7-5R8T-2W9B" }
+  ]
+}</pre>
+
+      <div class="callout small" style="margin-top:7pt"><b>Why Extended JSON?</b> Plain JSON has no ObjectId or Date. <span class="mono">{"$oid": "..."}</span> becomes an ObjectId and <span class="mono">{"$date": "..."}</span> a BSON Date on import. In <span class="mono">mongosh</span> they are <span class="mono">ObjectId("...")</span> and <span class="mono">ISODate("...")</span>, as in Step 5.</div>
+
+      <div class="callout small"><b>Consistency inside one order.</b> <span class="mono">quantity</span> is 3, <span class="mono">tickets</span> has 3 codes, <span class="mono">totalPriceKzt</span> = 3 × 18,000 = 54,000. The order points to the sample event and attendee.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== PAGE 7: STEP 4 ===================== -->
+<div class="page">
+  <h1>Step 4. Apply design patterns</h1>
+  <p>Two patterns solve workload problems; each names the operation it helps and its price.</p>
+
+  <div class="pattern-block">
+    <h2>4.1 Extended Reference</h2>
+    <p>Event lists and “my orders” need a few fields from another collection. A plain reference forces a <span class="mono">$lookup</span> on every read. I store the fields shown plus the reference for updates.</p>
+    <div class="ba-grid">
+      <div class="ba-col">
+        <div class="ba-label">Before</div>
+<pre>// events: only a reference
+{ "_id": ..., "title": "...",
+  "venueId": ObjectId("67ce...") }
+
+// orders: only a reference
+{ "_id": ..., "attendeeId": ObjectId("6ae8..."),
+  "eventId": ObjectId("6b0e...") }</pre>
+      </div>
+      <div class="ba-col">
+        <div class="ba-label">After</div>
+<pre>// events: reference + small venue copy
+"venue": { "venueId": ObjectId("67ce..."),
+           "name": "Astana Concert Hall",
+           "city": "Astana" }
+
+// orders: reference + event copy
+"event": { "eventId": ObjectId("6b0e..."),
+  "title": "Astana Spring Rock Fest 2027",
+  "startsAt": ISODate("2027-04-18T14:00:00Z"),
+  "venueName": "Astana Concert Hall",
+  "venueCity": "Astana" }</pre>
+      </div>
+    </div>
+    <p><b class="green">Operations improved.</b> Op 2 filters by <span class="mono">events.venue.city</span> in one indexed query. Op 3 gets the event title, date and venue from the order without <span class="mono">$lookup</span>; op 4 gets the venue name with the event.</p>
+    <p class="price"><b>Price.</b> Copies must follow the source: a venue rename updates its events; an event change updates the <span class="mono">event</span> copy in its orders. These changes are rare (≤1 per day); ops 2–4 reads are frequent. Tier name and price in orders are receipts: they stay as paid.</p>
+  </div>
+
+  <div class="pattern-block">
+    <h2>4.2 Computed</h2>
+    <p>Counting paid orders on every read is slow and opens a race. I store the result, <span class="mono">remainingTicketCount</span>, and the order total.</p>
+    <div class="ba-grid">
+      <div class="ba-col">
+        <div class="ba-label">Before</div>
+<pre>// events.ticketTiers: no counter
+{ "tierId": "standard", "name": "Standard",
+  "priceKzt": 18000, "totalTicketCount": 1700 }
+
+// orders: no stored total
+{ "unitPriceKzt": 18000, "quantity": 3 }</pre>
+      </div>
+      <div class="ba-col">
+        <div class="ba-label">After</div>
+<pre>// events.ticketTiers: stored counter
+{ "tierId": "standard", "name": "Standard",
+  "priceKzt": 18000, "totalTicketCount": 1700,
+  "remainingTicketCount": 1214 }
+
+// orders: stored total
+{ "unitPriceKzt": 18000, "quantity": 3,
+  "totalPriceKzt": 54000 }</pre>
+      </div>
+    </div>
+    <p><b class="green">Operations improved.</b> Op 1 checks and decrements <span class="mono">remainingTicketCount</span> in one <span class="mono">updateOne</span> (Step 5), so two buyers cannot take the last ticket. Op 4 shows tiers and counts from one document. <span class="mono">totalPriceKzt</span> avoids recomputing the total on each op 3 read.</p>
+    <p class="price"><b>Price.</b> Every order and cancellation updates the event counter. If the order insert fails after the decrement, the application adds the tickets back. A rare crash can leave the counter low; a periodic check compares counters with paid orders. <span class="mono">totalPriceKzt</span> must equal <span class="mono">quantity × unitPriceKzt</span>; <span class="mono">remainingTicketCount</span> must not go below zero.</p>
+  </div>
+</div>
+
+<!-- ===================== PAGE 8: STEP 5 QUERIES ===================== -->
+<div class="page">
+  <h1>Step 5. Evaluate the model</h1>
+  <p>The three main operations are checked against the samples. Op 1 updates <span class="mono">events</span>, then inserts an order; ops 2 and 3 are single-collection reads. No query needs a <span class="mono">$lookup</span>.</p>
+
+  <div class="qtitle"><span class="op">Operation 1.</span> Create an order for 3 Standard tickets — atomic reservation</div>
+<pre>// Same IDs as data/samples/events.json and orders.json.
+const eventId = ObjectId("6b0e8c9030abae1fbc7e9165");
+const attendeeId = ObjectId("6ae854944e28790982cbfae1");
+
+const reservation = db.events.updateOne(
+  {
+    _id: eventId,
+    status: "published",
+    ticketTiers: {
+      $elemMatch: {
+        tierId: "standard",
+        remainingTicketCount: { $gte: 3 }
+      }
+    }
+  },
+  { $inc: { "ticketTiers.$.remainingTicketCount": -3 } }
+);
+
+if (reservation.modifiedCount !== 1) {
+  throw new Error("Tickets are not available");
+}
+// Only after modifiedCount is 1, insert the order (same shape as orders.json).</pre>
+  <p class="small">Why it is safe: one document updates atomically. If two buyers try to take the last 3 tickets, only the first <span class="mono">updateOne</span> matches a published event with <span class="mono">remainingTicketCount ≥ 3</span>; the second gets <span class="mono">modifiedCount = 0</span> and no order is inserted. The <span class="mono">status</span> filter also blocks cancelled or finished events. If the order insert fails, the application adds 3 back to the same tier.</p>
+
+  <div class="qtitle"><span class="op">Operation 2.</span> Browse published events in Astana by date</div>
+<pre>db.events
+  .find(
+    {
+      "venue.city": "Astana",
+      status: "published",
+      startsAt: { $gte: ISODate("2027-01-01T00:00:00Z") }
+    },
+    {
+      _id: 0,
+      title: 1,
+      startsAt: 1,
+      "venue.name": 1,
+      "venue.city": 1,
+      "ticketTiers.name": 1,
+      "ticketTiers.priceKzt": 1,
+      "ticketTiers.remainingTicketCount": 1
+    }
+  )
+  .sort({ startsAt: 1 })
+  .limit(20);</pre>
+  <p class="small">This uses the index <span class="mono">{"venue.city": 1, status: 1, startsAt: 1}</span> for the filter and sort. With the samples it returns the Astana event with both tiers and remaining counts.</p>
+</div>
+
+<!-- ===================== PAGE 9: OPERATION 3 + EVALUATION + AI ===================== -->
+<div class="page">
+  <div class="qtitle" style="margin-top:0"><span class="op">Operation 3.</span> Show one attendee's orders, newest first</div>
+<pre>db.orders
+  .find(
+    { attendeeId: attendeeId },
+    {
+      _id: 0,
+      status: 1,
+      quantity: 1,
+      totalPriceKzt: 1,
+      purchasedAt: 1,
+      "event.title": 1,
+      "event.startsAt": 1,
+      "event.venueName": 1,
+      "event.venueCity": 1,
+      "tickets.ticketCode": 1
+    }
+  )
+  .sort({ purchasedAt: -1 });</pre>
+  <p class="small">One indexed read on <span class="mono">{attendeeId: 1, purchasedAt: -1}</span> returns the sample order with its event copy and three codes. No <span class="mono">$lookup</span>; the file is <span class="mono">queries/three_main_operations.js</span>.</p>
+
+  <h2 style="margin-top:7pt">Critical evaluation</h2>
+
+  <p><b>Compared with a relational design.</b> A relational version would need six tables: <span class="mono">venues</span>, <span class="mono">events</span>, <span class="mono">ticket_tiers</span>, <span class="mono">attendees</span>, <span class="mono">orders</span> and <span class="mono">tickets</span>. An event page would join <span class="mono">events + venues + ticket_tiers</span>; “my orders” joins <span class="mono">orders + events + venues</span>; validation joins <span class="mono">orders + tickets</span>. Here ops 2–4 each read one collection, op 5 searches one indexed <span class="mono">orders</span> collection, and op 1 reserves stock with one atomic update. Bounded child entities are embedded; shared or unbounded ones stay collections.</p>
+
+  <p><b>Advantages gained.</b> Single-document reads make ops 2–4 fast and simple. The conditional update in op 1 prevents overselling without a transaction or lock. Each index matches a ranked operation: browsing, my orders, ticket codes and sales. Orders keep the paid tier name and price as a receipt, so later price changes do not rewrite the purchase.</p>
+
+  <p><b>Costs accepted.</b> Data is duplicated: venue name and city in events; event title, date, venue, tier and price in orders; counters and totals. Order creation is two writes in two collections: the atomic update protects the limit, but a crash before the insert leaves stock reserved. Compensation on insert failure and a periodic check against paid orders handle this; a full transaction would add complexity this workload does not need. One order cannot mix tiers, and more than 10 tickets needs several orders, which keeps arrays far below 16 MB.</p>
+
+  <div class="conclusion"><b>Chosen approach: a bit of both.</b> A simple model would grow one document with orders or tiers and lose consistency. A performance-first model would copy more data and add collections for every read. This model embeds what is bounded and read together (tiers, tickets) and references what is shared or unbounded (venues, events, attendees, orders). At 2,000 events, 100,000 attendees and 400,000 orders (~350 MB), it gives one-document reads for common screens and one atomic write, with few copies to maintain.</div>
+
+  <h2 style="margin-top:8pt">AI usage</h2>
+  <p style="margin-bottom:2pt"><b class="terra">My changes in the AI output:</b></p>
+  <p>Claude was used to clarify assignment requirements and to check the project for compliance with the assessment criteria.</p>
+</div>
+
+</body>
+</html>
