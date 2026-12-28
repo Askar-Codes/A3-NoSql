@@ -1,0 +1,27 @@
+{
+  "_id": { "$oid": "6b0e8c9030abae1fbc7e9165" },
+  "title": "Astana Spring Rock Fest 2027",
+  "startsAt": { "$date": "2027-04-18T14:00:00Z" },
+  "status": "published",
+  "venue": {
+    "venueId": { "$oid": "67ce9c003d472cdb317f6b39" },
+    "name": "Astana Concert Hall",
+    "city": "Astana"
+  },
+  "ticketTiers": [
+    {
+      "tierId": "standard",
+      "name": "Standard",
+      "priceKzt": 18000,
+      "totalTicketCount": 1700,
+      "remainingTicketCount": 1214
+    },
+    {
+      "tierId": "vip",
+      "name": "VIP",
+      "priceKzt": 45000,
+      "totalTicketCount": 300,
+      "remainingTicketCount": 86
+    }
+  ]
+}

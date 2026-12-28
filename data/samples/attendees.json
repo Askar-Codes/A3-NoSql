@@ -1,0 +1,7 @@
+{
+  "_id": { "$oid": "6ae854944e28790982cbfae1" },
+  "fullName": "Aigerim Sadykova",
+  "email": "aigerim.sadykova@example.com",
+  "phone": "+7 701 000 01 42",
+  "createdAt": { "$date": "2026-11-02T09:15:00Z" }
+}

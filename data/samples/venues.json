@@ -1,0 +1,7 @@
+{
+  "_id": { "$oid": "67ce9c003d472cdb317f6b39" },
+  "name": "Astana Concert Hall",
+  "city": "Astana",
+  "address": "Turan Ave 55",
+  "capacity": 3500
+}
