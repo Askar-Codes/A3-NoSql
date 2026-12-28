@@ -1,0 +1,34 @@
+# Assignment 3 — Event Ticketing (MongoDB)
+
+A MongoDB data model for an event ticketing service, made for Assignment 3 (Topic 12). It covers venues, events, ticket tiers, attendees, orders and tickets.
+
+## Files
+
+- `A3_Balakhazy_Askar_SE-2532.pdf` — final report.
+- `data/samples/` — one sample document per collection: `venues.json`, `events.json`, `attendees.json`, `orders.json`.
+- `queries/three_main_operations.js` — three main operations for `mongosh`; prints their results.
+- `docs/a3/` — ERD and CRD diagrams as `.drawio` sources and `.png` images.
+- `report/` — report source (`report.html`) and PDF build script (`build_pdf.py`).
+
+## Run
+
+Load the sample data:
+
+```bash
+mongoimport --db ticketing --collection venues --file data/samples/venues.json
+mongoimport --db ticketing --collection events --file data/samples/events.json
+mongoimport --db ticketing --collection attendees --file data/samples/attendees.json
+mongoimport --db ticketing --collection orders --file data/samples/orders.json
+```
+
+Run the queries:
+
+```bash
+mongosh ticketing queries/three_main_operations.js
+```
+
+Build the PDF:
+
+```bash
+py report/build_pdf.py
+```

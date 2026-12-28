@@ -1,0 +1,18 @@
+# Local files that are not part of the submission
+defense_ru.md
+assignment.docx
+assignment.docx.docx
+
+# Temporary and build files
+_build_tmp.pdf
+report/_build_tmp.pdf
+*.tmp
+*.log
+~$*
+.~lock.*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
