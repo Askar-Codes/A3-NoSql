@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-27T12:00:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="erd-event-ticketing" name="ERD">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="675" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="erd-title" value="ERD — Event Ticketing (conceptual)" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=24;fontColor=#2E7D5B;fillColor=none;strokeColor=none;spacing=2;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="15" y="14" width="970" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="venue" value="&lt;b style=&quot;font-size:21px;&quot;&gt;Venue&lt;/b&gt;&lt;br&gt;&lt;br&gt;venueId&lt;br&gt;name&lt;br&gt;city&lt;br&gt;address&lt;br&gt;capacity" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#C3C8CC;strokeWidth=2;fontColor=#2F3437;align=left;verticalAlign=top;spacingLeft=10;spacingRight=8;spacingTop=6;fontFamily=Helvetica;fontSize=17" vertex="1" parent="1">
+          <mxGeometry x="15" y="65" width="220" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="event" value="&lt;b style=&quot;font-size:21px;&quot;&gt;Event&lt;/b&gt;&lt;br&gt;&lt;br&gt;eventId&lt;br&gt;title&lt;br&gt;startsAt&lt;br&gt;status" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#C3C8CC;strokeWidth=2;fontColor=#2F3437;align=left;verticalAlign=top;spacingLeft=10;spacingRight=8;spacingTop=6;fontFamily=Helvetica;fontSize=17" vertex="1" parent="1">
+          <mxGeometry x="390" y="65" width="220" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="tier" value="&lt;b style=&quot;font-size:21px;&quot;&gt;TicketTier&lt;/b&gt;&lt;br&gt;&lt;br&gt;tierId&lt;br&gt;name&lt;br&gt;priceKzt&lt;br&gt;totalTicketCount&lt;br&gt;remainingTicketCount" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#C3C8CC;strokeWidth=2;fontColor=#2F3437;align=left;verticalAlign=top;spacingLeft=10;spacingRight=8;spacingTop=6;fontFamily=Helvetica;fontSize=17" vertex="1" parent="1">
+          <mxGeometry x="765" y="65" width="220" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="attendee" value="&lt;b style=&quot;font-size:21px;&quot;&gt;Attendee&lt;/b&gt;&lt;br&gt;&lt;br&gt;attendeeId&lt;br&gt;fullName&lt;br&gt;email&lt;br&gt;phone&lt;br&gt;createdAt" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#C3C8CC;strokeWidth=2;fontColor=#2F3437;align=left;verticalAlign=top;spacingLeft=10;spacingRight=8;spacingTop=6;fontFamily=Helvetica;fontSize=17" vertex="1" parent="1">
+          <mxGeometry x="15" y="430" width="220" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="order" value="&lt;b style=&quot;font-size:21px;&quot;&gt;Order&lt;/b&gt;&lt;br&gt;&lt;br&gt;orderId&lt;br&gt;status&lt;br&gt;purchasedAt&lt;br&gt;quantity&lt;br&gt;totalPriceKzt" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#C3C8CC;strokeWidth=2;fontColor=#2F3437;align=left;verticalAlign=top;spacingLeft=10;spacingRight=8;spacingTop=6;fontFamily=Helvetica;fontSize=17" vertex="1" parent="1">
+          <mxGeometry x="390" y="420" width="220" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="ticket" value="&lt;b style=&quot;font-size:21px;&quot;&gt;Ticket&lt;/b&gt;&lt;br&gt;&lt;br&gt;ticketCode (unique)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#C3C8CC;strokeWidth=2;fontColor=#2F3437;align=left;verticalAlign=top;spacingLeft=10;spacingRight=8;spacingTop=6;fontFamily=Helvetica;fontSize=17" vertex="1" parent="1">
+          <mxGeometry x="765" y="465" width="220" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge-venue-event" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C3C8CC;strokeWidth=2;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="venue" target="event">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge-event-tier" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C3C8CC;strokeWidth=2;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="event" target="tier">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge-event-order" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C3C8CC;strokeWidth=2;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0" edge="1" parent="1" source="event" target="order">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge-attendee-order" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C3C8CC;strokeWidth=2;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="attendee" target="order">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge-order-ticket" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C3C8CC;strokeWidth=2;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="order" target="ticket">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="lbl-hosts" value="&lt;b&gt;hosts&lt;/b&gt;&lt;br&gt;1 : 0..N events&lt;br&gt;≈15 per year" style="html=1;whiteSpace=wrap;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="238" y="78" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="lbl-offers" value="&lt;b&gt;offers&lt;/b&gt;&lt;br&gt;1 : 1..8 tiers&lt;br&gt;usually 2–4" style="html=1;whiteSpace=wrap;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="612" y="78" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="lbl-places" value="&lt;b&gt;places&lt;/b&gt;&lt;br&gt;1 : 0..N orders&lt;br&gt;1–10 per buyer" style="html=1;whiteSpace=wrap;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="238" y="516" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="lbl-contains" value="&lt;b&gt;contains&lt;/b&gt;&lt;br&gt;1 : 1..10 tickets&lt;br&gt;average 2–3" style="html=1;whiteSpace=wrap;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="612" y="516" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="lbl-sold-in" value="&lt;b&gt;sold in&lt;/b&gt;&lt;br&gt;1 : 0..N orders&lt;br&gt;(up to a few thousand)" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="512" y="290" width="220" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="erd-note" value="&lt;b&gt;Attendee M : N Event through Order.&lt;/b&gt; One order = one attendee, one event, one ticket tier and 1–10 tickets. Weak entities: TicketTier belongs to Event; Ticket belongs to Order." style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="15" y="618" width="970" height="46" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

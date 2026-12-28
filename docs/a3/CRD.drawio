@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-27T12:00:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="crd-event-ticketing" name="CRD">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="855" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="crd-title" value="CRD — Event Ticketing (4 collections)" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=24;fontColor=#2E7D5B;fillColor=none;strokeColor=none;spacing=2;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="15" y="14" width="970" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-venues" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#C3C8CC;strokeWidth=2;fontColor=#2F3437" vertex="1" parent="1">
+          <mxGeometry x="15" y="95" width="220" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-venues-title" value="venues" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=21;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="25" y="100" width="200" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-venues-fields" value="_id: ObjectId&lt;br&gt;name: String&lt;br&gt;city: String&lt;br&gt;address: String&lt;br&gt;capacity: Int32" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="27" y="130" width="196" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-attendees" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#C3C8CC;strokeWidth=2;fontColor=#2F3437" vertex="1" parent="1">
+          <mxGeometry x="805" y="95" width="180" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-attendees-title" value="attendees" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=21;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="815" y="100" width="160" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-attendees-fields" value="_id: ObjectId&lt;br&gt;fullName: String&lt;br&gt;email: String&lt;br&gt;phone: String&lt;br&gt;createdAt: Date" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="817" y="130" width="160" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-events" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#C3C8CC;strokeWidth=2;fontColor=#2F3437" vertex="1" parent="1">
+          <mxGeometry x="390" y="65" width="320" height="385" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-events-title" value="events" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=21;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="400" y="69" width="300" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-events-fields" value="_id: ObjectId&lt;br&gt;title: String, status: String&lt;br&gt;startsAt: Date&lt;br&gt;venue: { venueId: ObjectId,&lt;br&gt;&amp;nbsp;&amp;nbsp;name: String, city: String }" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="402" y="99" width="298" height="112" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-events-tiers" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDEFF0;strokeColor=#C3C8CC;dashed=1;dashPattern=6 4;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="401" y="218" width="298" height="218" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-events-tiers-title" value="ticketTiers: [ ] &amp;nbsp;(1–8, embedded)" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=15.5;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="408" y="222" width="284" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-events-tiers-fields" value="tierId: String, name: String&lt;br&gt;priceKzt: Int32&lt;br&gt;totalTicketCount: Int32&lt;br&gt;remainingTicketCount: Int32&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;font color=&quot;#B86442&quot;&gt;(Computed; changed on order / cancel)&lt;/font&gt;" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="408" y="248" width="286" height="118" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-events-tiers-note" value="One updateOne checks and decrements one tier." style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=13.5;fontColor=#B86442;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="408" y="370" width="284" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-orders" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#C3C8CC;strokeWidth=2;fontColor=#2F3437" vertex="1" parent="1">
+          <mxGeometry x="320" y="525" width="460" height="275" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-orders-title" value="orders" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=21;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="330" y="529" width="440" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-orders-fields" value="_id: ObjectId&lt;br&gt;attendeeId: ObjectId → attendees._id&lt;br&gt;event: { eventId: ObjectId → events._id,&lt;br&gt;&amp;nbsp;&amp;nbsp;title, startsAt, venueName, venueCity }&lt;br&gt;ticketTierId, ticketTierName: String&lt;br&gt;unitPriceKzt, quantity, totalPriceKzt: Int32&lt;br&gt;status: String, purchasedAt: Date" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=15.5;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="332" y="559" width="436" height="138" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-orders-tickets" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDEFF0;strokeColor=#C3C8CC;dashed=1;dashPattern=6 4;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="332" y="700" width="436" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-orders-tickets-title" value="tickets: [ { ticketCode: String } ] &amp;nbsp;(1–10, embedded)" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=15.5;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="340" y="704" width="420" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-orders-tickets-note" value="length = quantity; ticketCode is unique (index for op 5)" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=14.5;fontColor=#B86442;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="340" y="732" width="420" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="ref-events-venues" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C3C8CC;strokeWidth=2;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=14;endSize=14;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.2987;entryX=1;entryY=0.5" edge="1" parent="1" source="crd-events" target="crd-venues">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ref-orders-events" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C3C8CC;strokeWidth=2;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=14;endSize=14;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1" edge="1" parent="1" source="crd-orders" target="crd-events">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ref-orders-attendees" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C3C8CC;strokeWidth=2;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=14;endSize=14;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.4545;entryX=0.5;entryY=1" edge="1" parent="1" source="crd-orders" target="crd-attendees">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="895" y="650"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="crd-lbl-venues" value="&lt;b&gt;0..N events&lt;/b&gt;&lt;br&gt;&lt;b&gt;for 1 venue&lt;/b&gt;&lt;br&gt;≈15 per year" style="html=1;whiteSpace=wrap;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="238" y="112" width="149" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-lbl-events" value="&lt;b&gt;0..N orders : 1 event&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="560" y="467" width="200" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-lbl-attendees" value="&lt;b&gt;0..N orders&lt;/b&gt;&lt;br&gt;&lt;b&gt;for 1 attendee&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="728" y="330" width="157" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="crd-note" value="Crow's foot: fork = many (0..N), bar = one. Lines connect referencing and referenced collections. Dashed boxes are embedded arrays." style="html=1;whiteSpace=wrap;rounded=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#2F3437;fillColor=none;strokeColor=none;spacing=2;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="15" y="810" width="970" height="40" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
