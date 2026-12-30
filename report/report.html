@@ -315,17 +315,6 @@
     font-weight: bold;
     margin-bottom: 1mm;
   }
-  .placeholder-note {
-    border: 1pt dashed #C3C8CC;
-    background: #EDEFF0;
-    padding: 6pt 8pt;
-    color: #2F3437;
-    font-size: 9.4pt;
-    line-height: 1.3;
-    margin-top: 4pt;
-  }
-  .placeholder-note b { color: #2F3437; }
-  .fill-line { display: block; border-bottom: 0.6pt solid #C3C8CC; height: 13pt; margin-top: 5pt; }
 </style>
 </head>
 <body>
@@ -727,7 +716,7 @@
 <!-- ===================== PAGE 8: STEP 5 QUERIES ===================== -->
 <div class="page">
   <h1>Step 5. Evaluate the model</h1>
-  <p>The three main operations are checked against the samples. Op 1 updates <span class="mono">events</span>, then inserts an order; ops 2 and 3 are single-collection reads. No query needs a <span class="mono">$lookup</span>.</p>
+  <p>The three main operations are checked against the samples. Op 1 updates <span class="mono">events</span>; the application then inserts the order (not shown here). Ops 2 and 3 are single-collection reads. No query needs a <span class="mono">$lookup</span>.</p>
 
   <div class="qtitle"><span class="op">Operation 1.</span> Create an order for 3 Standard tickets — atomic reservation</div>
 <pre>// Same IDs as data/samples/events.json and orders.json.
@@ -751,8 +740,8 @@ const reservation = db.events.updateOne(
 if (reservation.modifiedCount !== 1) {
   throw new Error("Tickets are not available");
 }
-// Only after modifiedCount is 1, insert the order (same shape as orders.json).</pre>
-  <p class="small">Why it is safe: one document updates atomically. If two buyers try to take the last 3 tickets, only the first <span class="mono">updateOne</span> matches a published event with <span class="mono">remainingTicketCount ≥ 3</span>; the second gets <span class="mono">modifiedCount = 0</span> and no order is inserted. The <span class="mono">status</span> filter also blocks cancelled or finished events. If the order insert fails, the application adds 3 back to the same tier.</p>
+// If modifiedCount is 1, the application then inserts the order (not shown here).</pre>
+  <p class="small">Why it is safe: one document updates atomically. If two buyers try to take the last 3 tickets, only the first <span class="mono">updateOne</span> matches a published event with <span class="mono">remainingTicketCount ≥ 3</span>; the second gets <span class="mono">modifiedCount = 0</span> and no order is inserted. The <span class="mono">status</span> filter also blocks cancelled or finished events. If the order insert (done by the application, not shown) fails, the application adds 3 back to the same tier.</p>
 
   <div class="qtitle"><span class="op">Operation 2.</span> Browse published events in Astana by date</div>
 <pre>db.events

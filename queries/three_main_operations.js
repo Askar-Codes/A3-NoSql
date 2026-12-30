@@ -23,7 +23,7 @@ const reservation = db.events.updateOne(
 if (reservation.modifiedCount !== 1) {
   throw new Error("Tickets are not available");
 }
-// Only after modifiedCount is 1, insert the order (same shape as orders.json).
+// If modifiedCount is 1, the application then inserts the order (not shown here).
 print("Operation 1: reserve 3 Standard tickets");
 printjson(reservation);
 
