@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="940" viewBox="0 0 1800 940">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2F3437"/>
+    </marker>
+    <marker id="arrow-return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2E7D5B"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#B86442"/>
+    </marker>
+  </defs>
+  <rect width="1800" height="940" fill="#FFFFFF"/>
+  <style>
+    .sans { font-family: Calibri, "Segoe UI", Arial, sans-serif; }
+    .title { font-size: 34px; font-weight: 700; fill: #2F3437; }
+    .box-text { font-size: 26px; font-weight: 700; fill: #2F3437; }
+    .box-light { font-size: 26px; font-weight: 700; fill: #FFFFFF; }
+    .msg { font-size: 25px; font-weight: 600; fill: #2F3437; paint-order: stroke; stroke: #FFFFFF; stroke-width: 6px; stroke-linejoin: round; }
+    .ret { font-size: 25px; font-weight: 600; fill: #2E7D5B; paint-order: stroke; stroke: #FFFFFF; stroke-width: 6px; stroke-linejoin: round; }
+    .cond { font-size: 27px; font-weight: 700; fill: #2F3437; }
+    .cond-write { font-size: 27px; font-weight: 700; fill: #B86442; }
+  </style>
+
+  <text x="40" y="42" class="sans title">Buy 3 Standard tickets — operation 1 (most important)</text>
+  <rect x="40" y="54" width="90" height="4" fill="#2E7D5B"/>
+
+  <!-- Lifelines -->
+  <g stroke="#C3C8CC" stroke-width="2" stroke-dasharray="7 7">
+    <line x1="120" y1="156" x2="120" y2="925"/>
+    <line x1="400" y1="156" x2="400" y2="925"/>
+    <line x1="840" y1="156" x2="840" y2="925"/>
+    <line x1="1100" y1="156" x2="1100" y2="925"/>
+    <line x1="1430" y1="156" x2="1430" y2="925"/>
+  </g>
+
+  <!-- Header boxes -->
+  <rect x="25" y="102" width="190" height="54" rx="8" fill="#FFFFFF" stroke="#C3C8CC" stroke-width="2"/>
+  <text x="120" y="138" text-anchor="middle" class="sans box-text">Attendee</text>
+
+  <rect x="285" y="102" width="230" height="54" rx="8" fill="#2F3437" stroke="#2F3437" stroke-width="2"/>
+  <text x="400" y="138" text-anchor="middle" class="sans box-light">Node.js app</text>
+
+  <rect x="750" y="102" width="180" height="54" rx="8" fill="#EDEFF0" stroke="#C3C8CC" stroke-width="2"/>
+  <text x="840" y="138" text-anchor="middle" class="sans box-text">events</text>
+
+  <rect x="1010" y="102" width="180" height="54" rx="8" fill="#EDEFF0" stroke="#C3C8CC" stroke-width="2"/>
+  <text x="1100" y="138" text-anchor="middle" class="sans box-text">attendees</text>
+
+  <rect x="1325" y="102" width="210" height="54" rx="8" fill="#EDEFF0" stroke="#C3C8CC" stroke-width="2"/>
+  <text x="1430" y="138" text-anchor="middle" class="sans box-text">orders</text>
+
+  <!-- Activation bars -->
+  <rect x="391" y="212" width="18" height="684" fill="#EDEFF0" stroke="#2F3437" stroke-width="1.6"/>
+  <rect x="832" y="274" width="16" height="56" fill="#C3C8CC"/>
+  <rect x="1092" y="384" width="16" height="46" fill="#C3C8CC"/>
+  <rect x="832" y="498" width="16" height="58" fill="#C3C8CC"/>
+  <rect x="1422" y="652" width="16" height="58" fill="#C3C8CC"/>
+  <rect x="832" y="842" width="16" height="36" fill="#C3C8CC"/>
+
+  <!-- 1. User action -->
+  <line x1="120" y1="206" x2="388" y2="206" stroke="#2F3437" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <text x="255" y="195" text-anchor="middle" class="sans msg">1. buy 3 tickets</text>
+
+  <!-- 2. Load event -->
+  <line x1="409" y1="276" x2="829" y2="276" stroke="#2F3437" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <text x="424" y="264" class="sans msg">2. findOne(published, Standard ≥ 3)</text>
+  <line x1="832" y1="328" x2="412" y2="328" stroke="#2E7D5B" stroke-width="2.2" stroke-dasharray="8 6" marker-end="url(#arrow-return)"/>
+  <text x="620" y="318" text-anchor="middle" class="sans ret">event + tier + venue copy</text>
+
+  <!-- 3. Load attendee -->
+  <line x1="409" y1="386" x2="1089" y2="386" stroke="#2F3437" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <text x="750" y="375" text-anchor="middle" class="sans msg">3. findOne({}, sort: {_id: 1})</text>
+  <line x1="1092" y1="430" x2="412" y2="430" stroke="#2E7D5B" stroke-width="2.2" stroke-dasharray="8 6" marker-end="url(#arrow-return)"/>
+  <text x="750" y="420" text-anchor="middle" class="sans ret">attendee</text>
+
+  <!-- 4. Reserve tickets -->
+  <line x1="409" y1="500" x2="829" y2="500" stroke="#2F3437" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <text x="426" y="468" class="sans msg">4. updateOne(status = published, remaining ≥ 3,</text>
+  <text x="426" y="492" class="sans msg">$inc: {remainingTicketCount: −3})</text>
+  <line x1="832" y1="554" x2="412" y2="554" stroke="#2E7D5B" stroke-width="2.2" stroke-dasharray="8 6" marker-end="url(#arrow-return)"/>
+  <text x="620" y="526" text-anchor="middle" class="sans ret">modifiedCount = 1</text>
+  <text x="620" y="548" text-anchor="middle" class="sans ret">(if 0: stop, no order)</text>
+
+  <!-- alt frame: order insert success / failure -->
+  <rect x="280" y="584" width="1490" height="324" fill="none" stroke="#B86442" stroke-width="2.2"/>
+  <rect x="280" y="584" width="120" height="34" fill="#B86442"/>
+  <text x="340" y="610" text-anchor="middle" class="sans" style="font-size:27px;font-weight:700;fill:#FFFFFF">alt</text>
+  <text x="420" y="610" class="sans cond">[insert succeeds]</text>
+
+  <!-- 5. Insert order -->
+  <line x1="409" y1="652" x2="1419" y2="652" stroke="#2F3437" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <text x="915" y="640" text-anchor="middle" class="sans msg">5. insertOne(order: 3 ticket codes, total = 3 × unitPrice, event copy)</text>
+  <line x1="1422" y1="708" x2="412" y2="708" stroke="#2E7D5B" stroke-width="2.2" stroke-dasharray="8 6" marker-end="url(#arrow-return)"/>
+  <text x="920" y="698" text-anchor="middle" class="sans ret">insertedId</text>
+  <line x1="388" y1="744" x2="134" y2="744" stroke="#2E7D5B" stroke-width="2.2" stroke-dasharray="8 6" marker-end="url(#arrow-return)"/>
+  <text x="255" y="734" text-anchor="middle" class="sans ret">orderId, total KZT</text>
+
+  <!-- alt divider -->
+  <line x1="280" y1="762" x2="1770" y2="762" stroke="#B86442" stroke-width="1.6" stroke-dasharray="7 6"/>
+  <text x="420" y="782" class="sans cond-write">[insert fails]</text>
+
+  <!-- 6. Compensating update -->
+  <line x1="409" y1="842" x2="829" y2="842" stroke="#B86442" stroke-width="2.4" marker-end="url(#arrow-terra)"/>
+  <text x="426" y="808" class="sans msg">6. updateOne($inc: +3)</text>
+  <text x="426" y="832" class="sans msg">return reserved tickets</text>
+  <line x1="832" y1="878" x2="412" y2="878" stroke="#2E7D5B" stroke-width="2.2" stroke-dasharray="8 6" marker-end="url(#arrow-return)"/>
+  <text x="620" y="869" text-anchor="middle" class="sans ret">modifiedCount = 1</text>
+  <line x1="388" y1="897" x2="134" y2="897" stroke="#2E7D5B" stroke-width="2.2" stroke-dasharray="8 6" marker-end="url(#arrow-return)"/>
+  <text x="382" y="890" text-anchor="end" class="sans ret">error; tickets returned</text>
+</svg>

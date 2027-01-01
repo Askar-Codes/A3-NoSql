@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+  <style>
+    .sans { font-family: Calibri, "Segoe UI", Arial, sans-serif; }
+    .title { font-size: 34px; font-weight: 700; fill: #2F3437; }
+    .heading { font-size: 25px; font-weight: 700; fill: #FFFFFF; }
+    .uc-main { font-size: 23px; font-weight: 700; fill: #2F3437; }
+    .uc-sub { font-size: 18px; font-weight: 700; fill: #2F3437; }
+    .sub-read { fill: #2E7D5B; }
+    .sub-write { fill: #B86442; }
+    .actor-label { font-size: 24px; font-weight: 700; fill: #2F3437; }
+    .legend { font-size: 18px; fill: #2F3437; }
+  </style>
+
+  <text x="40" y="44" class="sans title">Use case diagram — Event Ticketing</text>
+  <rect x="40" y="56" width="90" height="4" fill="#2E7D5B"/>
+
+  <!-- System boundary -->
+  <rect x="360" y="82" width="880" height="762" rx="22" fill="#FFFFFF" stroke="#C3C8CC" stroke-width="2.5"/>
+  <path d="M382 82 H1218 Q1240 82 1240 104 V134 H360 V104 Q360 82 382 82 Z" fill="#2F3437"/>
+  <text x="800" y="116" text-anchor="middle" class="sans heading">Event Ticketing (MongoDB) — workload operations 1–10</text>
+
+  <!-- Association lines: Attendee -->
+  <g stroke="#2F3437" stroke-width="1.7" fill="none" opacity="0.75">
+    <line x1="188" y1="372" x2="386" y2="195"/>
+    <line x1="188" y1="372" x2="385" y2="300"/>
+    <line x1="188" y1="372" x2="385" y2="405"/>
+    <line x1="188" y1="372" x2="385" y2="510"/>
+    <line x1="188" y1="372" x2="385" y2="615"/>
+    <line x1="188" y1="372" x2="385" y2="720"/>
+  </g>
+
+  <!-- Association lines: right side actors -->
+  <g stroke="#2F3437" stroke-width="1.7" fill="none" opacity="0.75">
+    <line x1="1414" y1="160" x2="1214" y2="195"/>
+    <line x1="1414" y1="160" x2="1214" y2="300"/>
+    <line x1="1414" y1="438" x2="1214" y2="470"/>
+  </g>
+  <line x1="1414" y1="650" x2="1214" y2="680" stroke="#B86442" stroke-width="1.9" stroke-dasharray="8 5" fill="none"/>
+
+  <!-- Use cases: left column -->
+  <g>
+    <ellipse cx="565" cy="195" rx="178" ry="41" fill="#EDEFF0" stroke="#B86442" stroke-width="2.4"/>
+    <text x="565" y="191" text-anchor="middle" class="sans uc-main">Register an attendee</text>
+    <text x="565" y="212" text-anchor="middle" class="sans uc-sub sub-write">Op 9 · write</text>
+
+    <ellipse cx="565" cy="300" rx="178" ry="41" fill="#FFFFFF" stroke="#2E7D5B" stroke-width="2.4"/>
+    <text x="565" y="296" text-anchor="middle" class="sans uc-main">Browse published events</text>
+    <text x="565" y="317" text-anchor="middle" class="sans uc-sub sub-read">Op 2 · read</text>
+
+    <ellipse cx="565" cy="405" rx="178" ry="41" fill="#FFFFFF" stroke="#2E7D5B" stroke-width="2.4"/>
+    <text x="565" y="401" text-anchor="middle" class="sans uc-main">View an event page</text>
+    <text x="565" y="422" text-anchor="middle" class="sans uc-sub sub-read">Op 4 · read</text>
+
+    <ellipse cx="565" cy="510" rx="178" ry="41" fill="#EDEFF0" stroke="#B86442" stroke-width="2.4"/>
+    <text x="565" y="506" text-anchor="middle" class="sans uc-main">Buy tickets</text>
+    <text x="565" y="527" text-anchor="middle" class="sans uc-sub sub-write">Op 1 · write</text>
+
+    <ellipse cx="565" cy="615" rx="178" ry="41" fill="#FFFFFF" stroke="#2E7D5B" stroke-width="2.4"/>
+    <text x="565" y="611" text-anchor="middle" class="sans uc-main">See my orders</text>
+    <text x="565" y="632" text-anchor="middle" class="sans uc-sub sub-read">Op 3 · read</text>
+
+    <ellipse cx="565" cy="720" rx="178" ry="41" fill="#EDEFF0" stroke="#B86442" stroke-width="2.4"/>
+    <text x="565" y="716" text-anchor="middle" class="sans uc-main">Cancel an order</text>
+    <text x="565" y="737" text-anchor="middle" class="sans uc-sub sub-write">Op 6 · write</text>
+  </g>
+
+  <!-- Use cases: right column -->
+  <g>
+    <ellipse cx="1035" cy="195" rx="178" ry="41" fill="#EDEFF0" stroke="#B86442" stroke-width="2.4"/>
+    <text x="1035" y="191" text-anchor="middle" class="sans uc-main">Publish an event</text>
+    <text x="1035" y="212" text-anchor="middle" class="sans uc-sub sub-write">Op 8 · write</text>
+
+    <ellipse cx="1035" cy="300" rx="178" ry="41" fill="#FFFFFF" stroke="#2E7D5B" stroke-width="2.4"/>
+    <text x="1035" y="296" text-anchor="middle" class="sans uc-main">View sales summary</text>
+    <text x="1035" y="317" text-anchor="middle" class="sans uc-sub sub-read">Op 7 · read</text>
+
+    <ellipse cx="1035" cy="470" rx="178" ry="41" fill="#FFFFFF" stroke="#2E7D5B" stroke-width="2.4"/>
+    <text x="1035" y="466" text-anchor="middle" class="sans uc-main">Validate ticket code</text>
+    <text x="1035" y="487" text-anchor="middle" class="sans uc-sub sub-read">Op 5 · read</text>
+
+    <ellipse cx="1035" cy="680" rx="178" ry="44" fill="#EDEFF0" stroke="#B86442" stroke-width="2.4" stroke-dasharray="8 5"/>
+    <text x="1035" y="675" text-anchor="middle" class="sans uc-main" style="font-size:21px">Delete one old cancelled order</text>
+    <text x="1035" y="697" text-anchor="middle" class="sans uc-sub sub-write">Op 10 · write · new</text>
+  </g>
+
+  <!-- Actor: Attendee -->
+  <g stroke="#2F3437" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <circle cx="150" cy="347" r="18" fill="#FFFFFF"/>
+    <line x1="150" y1="365" x2="150" y2="415"/>
+    <line x1="120" y1="385" x2="180" y2="385"/>
+    <line x1="150" y1="415" x2="125" y2="465"/>
+    <line x1="150" y1="415" x2="175" y2="465"/>
+  </g>
+  <text x="150" y="499" text-anchor="middle" class="sans actor-label">Attendee</text>
+
+  <!-- Actor: Organizer -->
+  <g stroke="#2F3437" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <circle cx="1450" cy="137" r="18" fill="#FFFFFF"/>
+    <line x1="1450" y1="155" x2="1450" y2="205"/>
+    <line x1="1420" y1="175" x2="1480" y2="175"/>
+    <line x1="1450" y1="205" x2="1425" y2="255"/>
+    <line x1="1450" y1="205" x2="1475" y2="255"/>
+  </g>
+  <text x="1450" y="287" text-anchor="middle" class="sans actor-label">Organizer</text>
+
+  <!-- Actor: Staff -->
+  <g stroke="#2F3437" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <circle cx="1450" cy="417" r="18" fill="#FFFFFF"/>
+    <line x1="1450" y1="435" x2="1450" y2="485"/>
+    <line x1="1420" y1="455" x2="1480" y2="455"/>
+    <line x1="1450" y1="485" x2="1425" y2="535"/>
+    <line x1="1450" y1="485" x2="1475" y2="535"/>
+  </g>
+  <text x="1450" y="567" text-anchor="middle" class="sans actor-label">Staff</text>
+
+  <!-- Actor: Admin / cleanup -->
+  <g stroke="#B86442" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <circle cx="1450" cy="627" r="18" fill="#FFFFFF"/>
+    <line x1="1450" y1="645" x2="1450" y2="695"/>
+    <line x1="1420" y1="665" x2="1480" y2="665"/>
+    <line x1="1450" y1="695" x2="1425" y2="745"/>
+    <line x1="1450" y1="695" x2="1475" y2="745"/>
+  </g>
+  <text x="1450" y="778" text-anchor="middle" class="sans actor-label" style="fill:#B86442">Admin / cleanup</text>
+
+  <!-- Legend -->
+  <text x="40" y="870" class="sans legend">Read = green border and white fill · Write = terracotta border and light fill · Dashed ellipse = new operation 10.</text>
+</svg>
