@@ -1,0 +1,92 @@
+[
+  {
+    "_id": {
+      "$oid": "000000000000000000000001"
+    },
+    "name": "Astana Music Hall",
+    "city": "Astana",
+    "address": "12 Dostyk Street",
+    "capacity": 4200
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000002"
+    },
+    "name": "Astana Congress Arena",
+    "city": "Astana",
+    "address": "34 Mangilik El Avenue",
+    "capacity": 5200
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000003"
+    },
+    "name": "Almaty Central Concert Hall",
+    "city": "Almaty",
+    "address": "18 Abylai Khan Avenue",
+    "capacity": 3800
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000004"
+    },
+    "name": "Almaty Event Arena",
+    "city": "Almaty",
+    "address": "75 Al-Farabi Avenue",
+    "capacity": 5600
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000005"
+    },
+    "name": "Shymkent Drama Theatre",
+    "city": "Shymkent",
+    "address": "9 Tauke Khan Avenue",
+    "capacity": 3200
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000006"
+    },
+    "name": "Karaganda Concert Palace",
+    "city": "Karaganda",
+    "address": "21 Bukhar-Zhyrau Avenue",
+    "capacity": 3600
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000007"
+    },
+    "name": "Aktobe Philharmonic Hall",
+    "city": "Aktobe",
+    "address": "14 Abilkaiyr Khan Street",
+    "capacity": 3300
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000008"
+    },
+    "name": "Atyrau Sports Arena",
+    "city": "Atyrau",
+    "address": "6 Satpayev Avenue",
+    "capacity": 4500
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000009"
+    },
+    "name": "Aktau Seaside Theatre",
+    "city": "Aktau",
+    "address": "4 Orken Street",
+    "capacity": 3100
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000000a"
+    },
+    "name": "Pavlodar Central Arena",
+    "city": "Pavlodar",
+    "address": "27 Lomov Street",
+    "capacity": 4000
+  }
+]

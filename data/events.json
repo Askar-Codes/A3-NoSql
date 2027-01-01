@@ -1,0 +1,1988 @@
+[
+  {
+    "_id": {
+      "$oid": "00000000000000000000000b"
+    },
+    "title": "Astana Jazz Night",
+    "startsAt": {
+      "$date": "2027-01-31T01:00:52.092Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000001"
+      },
+      "name": "Astana Music Hall",
+      "city": "Astana"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 17108,
+        "totalTicketCount": 578,
+        "remainingTicketCount": 489
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 51460,
+        "totalTicketCount": 658,
+        "remainingTicketCount": 587
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 10201,
+        "totalTicketCount": 414,
+        "remainingTicketCount": 392
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 9777,
+        "totalTicketCount": 486,
+        "remainingTicketCount": 475
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000000c"
+    },
+    "title": "Astana Comedy Show",
+    "startsAt": {
+      "$date": "2027-03-13T03:25:43.520Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000002"
+      },
+      "name": "Astana Congress Arena",
+      "city": "Astana"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 19364,
+        "totalTicketCount": 584,
+        "remainingTicketCount": 528
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 59562,
+        "totalTicketCount": 503,
+        "remainingTicketCount": 485
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 10347,
+        "totalTicketCount": 380,
+        "remainingTicketCount": 367
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000000d"
+    },
+    "title": "Almaty Comedy Show",
+    "startsAt": {
+      "$date": "2027-04-03T09:40:39.025Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000003"
+      },
+      "name": "Almaty Central Concert Hall",
+      "city": "Almaty"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 24319,
+        "totalTicketCount": 655,
+        "remainingTicketCount": 638
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 50341,
+        "totalTicketCount": 479,
+        "remainingTicketCount": 477
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 10236,
+        "totalTicketCount": 523,
+        "remainingTicketCount": 520
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000000e"
+    },
+    "title": "Almaty Symphony Concert",
+    "startsAt": {
+      "$date": "2027-03-25T08:02:35.974Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000004"
+      },
+      "name": "Almaty Event Arena",
+      "city": "Almaty"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 23746,
+        "totalTicketCount": 403,
+        "remainingTicketCount": 229
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 46860,
+        "totalTicketCount": 674,
+        "remainingTicketCount": 616
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 11349,
+        "totalTicketCount": 575,
+        "remainingTicketCount": 546
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000000f"
+    },
+    "title": "Shymkent Symphony Concert",
+    "startsAt": {
+      "$date": "2027-04-15T18:51:56.994Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000005"
+      },
+      "name": "Shymkent Drama Theatre",
+      "city": "Shymkent"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 22544,
+        "totalTicketCount": 596,
+        "remainingTicketCount": 556
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 54138,
+        "totalTicketCount": 481,
+        "remainingTicketCount": 437
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 10672,
+        "totalTicketCount": 373,
+        "remainingTicketCount": 365
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 7863,
+        "totalTicketCount": 315,
+        "remainingTicketCount": 305
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000010"
+    },
+    "title": "Karaganda Rock Festival",
+    "startsAt": {
+      "$date": "2027-01-21T05:40:01.367Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000006"
+      },
+      "name": "Karaganda Concert Palace",
+      "city": "Karaganda"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 24621,
+        "totalTicketCount": 477,
+        "remainingTicketCount": 456
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 46838,
+        "totalTicketCount": 531,
+        "remainingTicketCount": 525
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000011"
+    },
+    "title": "Aktobe Stand-up Evening",
+    "startsAt": {
+      "$date": "2027-03-12T11:53:54.142Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000007"
+      },
+      "name": "Aktobe Philharmonic Hall",
+      "city": "Aktobe"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 16043,
+        "totalTicketCount": 590,
+        "remainingTicketCount": 434
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 39618,
+        "totalTicketCount": 490,
+        "remainingTicketCount": 420
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 11807,
+        "totalTicketCount": 393,
+        "remainingTicketCount": 350
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000012"
+    },
+    "title": "Atyrau Music Awards",
+    "startsAt": {
+      "$date": "2027-04-23T05:17:19.907Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000008"
+      },
+      "name": "Atyrau Sports Arena",
+      "city": "Atyrau"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 22764,
+        "totalTicketCount": 696,
+        "remainingTicketCount": 673
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 51032,
+        "totalTicketCount": 482,
+        "remainingTicketCount": 462
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 11130,
+        "totalTicketCount": 664,
+        "remainingTicketCount": 663
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 10957,
+        "totalTicketCount": 585,
+        "remainingTicketCount": 576
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000013"
+    },
+    "title": "Aktau Boxing Night",
+    "startsAt": {
+      "$date": "2027-02-14T15:20:27.912Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000009"
+      },
+      "name": "Aktau Seaside Theatre",
+      "city": "Aktau"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 20294,
+        "totalTicketCount": 660,
+        "remainingTicketCount": 648
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 42853,
+        "totalTicketCount": 316,
+        "remainingTicketCount": 315
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 8755,
+        "totalTicketCount": 462,
+        "remainingTicketCount": 459
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 11038,
+        "totalTicketCount": 442,
+        "remainingTicketCount": 439
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000014"
+    },
+    "title": "Pavlodar Ballet Evening",
+    "startsAt": {
+      "$date": "2027-03-25T08:31:55.848Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "00000000000000000000000a"
+      },
+      "name": "Pavlodar Central Arena",
+      "city": "Pavlodar"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 16395,
+        "totalTicketCount": 566,
+        "remainingTicketCount": 449
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 40961,
+        "totalTicketCount": 691,
+        "remainingTicketCount": 595
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000015"
+    },
+    "title": "Astana Symphony Concert",
+    "startsAt": {
+      "$date": "2027-03-04T08:22:03.694Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000001"
+      },
+      "name": "Astana Music Hall",
+      "city": "Astana"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 19386,
+        "totalTicketCount": 514,
+        "remainingTicketCount": 499
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 35904,
+        "totalTicketCount": 643,
+        "remainingTicketCount": 629
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 10368,
+        "totalTicketCount": 553,
+        "remainingTicketCount": 553
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 9936,
+        "totalTicketCount": 489,
+        "remainingTicketCount": 489
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000016"
+    },
+    "title": "Astana Rock Festival",
+    "startsAt": {
+      "$date": "2027-01-26T18:22:10.240Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000002"
+      },
+      "name": "Astana Congress Arena",
+      "city": "Astana"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 17928,
+        "totalTicketCount": 517,
+        "remainingTicketCount": 507
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 42426,
+        "totalTicketCount": 328,
+        "remainingTicketCount": 323
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 11834,
+        "totalTicketCount": 515,
+        "remainingTicketCount": 515
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000017"
+    },
+    "title": "Almaty Rock Festival",
+    "startsAt": {
+      "$date": "2027-01-28T00:37:18.812Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000003"
+      },
+      "name": "Almaty Central Concert Hall",
+      "city": "Almaty"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 17359,
+        "totalTicketCount": 475,
+        "remainingTicketCount": 466
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 49986,
+        "totalTicketCount": 303,
+        "remainingTicketCount": 297
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000018"
+    },
+    "title": "Almaty Stand-up Evening",
+    "startsAt": {
+      "$date": "2027-02-19T18:24:23.232Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000004"
+      },
+      "name": "Almaty Event Arena",
+      "city": "Almaty"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 23887,
+        "totalTicketCount": 532,
+        "remainingTicketCount": 507
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 40356,
+        "totalTicketCount": 427,
+        "remainingTicketCount": 417
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 10654,
+        "totalTicketCount": 489,
+        "remainingTicketCount": 487
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000019"
+    },
+    "title": "Shymkent Rock Festival",
+    "startsAt": {
+      "$date": "2027-01-31T11:56:41.421Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000005"
+      },
+      "name": "Shymkent Drama Theatre",
+      "city": "Shymkent"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 24133,
+        "totalTicketCount": 555,
+        "remainingTicketCount": 546
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 51088,
+        "totalTicketCount": 629,
+        "remainingTicketCount": 622
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000001a"
+    },
+    "title": "Karaganda Stand-up Evening",
+    "startsAt": {
+      "$date": "2027-05-28T20:07:45.209Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000006"
+      },
+      "name": "Karaganda Concert Palace",
+      "city": "Karaganda"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 24686,
+        "totalTicketCount": 474,
+        "remainingTicketCount": 448
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 54332,
+        "totalTicketCount": 544,
+        "remainingTicketCount": 536
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000001b"
+    },
+    "title": "Aktobe Music Awards",
+    "startsAt": {
+      "$date": "2027-05-30T15:22:45.333Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000007"
+      },
+      "name": "Aktobe Philharmonic Hall",
+      "city": "Aktobe"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 24731,
+        "totalTicketCount": 679,
+        "remainingTicketCount": 666
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 49818,
+        "totalTicketCount": 405,
+        "remainingTicketCount": 391
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000001c"
+    },
+    "title": "Atyrau Boxing Night",
+    "startsAt": {
+      "$date": "2027-05-15T08:48:35.405Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000008"
+      },
+      "name": "Atyrau Sports Arena",
+      "city": "Atyrau"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 17108,
+        "totalTicketCount": 487,
+        "remainingTicketCount": 453
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 37058,
+        "totalTicketCount": 575,
+        "remainingTicketCount": 565
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000001d"
+    },
+    "title": "Aktau Ballet Evening",
+    "startsAt": {
+      "$date": "2027-02-06T15:21:34.925Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000009"
+      },
+      "name": "Aktau Seaside Theatre",
+      "city": "Aktau"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 23557,
+        "totalTicketCount": 674,
+        "remainingTicketCount": 659
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 40147,
+        "totalTicketCount": 640,
+        "remainingTicketCount": 629
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 11674,
+        "totalTicketCount": 378,
+        "remainingTicketCount": 376
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 8820,
+        "totalTicketCount": 323,
+        "remainingTicketCount": 322
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000001e"
+    },
+    "title": "Pavlodar Theatre Premiere",
+    "startsAt": {
+      "$date": "2027-03-03T22:05:48.512Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "00000000000000000000000a"
+      },
+      "name": "Pavlodar Central Arena",
+      "city": "Pavlodar"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 22425,
+        "totalTicketCount": 669,
+        "remainingTicketCount": 653
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 49576,
+        "totalTicketCount": 612,
+        "remainingTicketCount": 608
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 8817,
+        "totalTicketCount": 342,
+        "remainingTicketCount": 341
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 11459,
+        "totalTicketCount": 441,
+        "remainingTicketCount": 440
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000001f"
+    },
+    "title": "Astana Stand-up Evening",
+    "startsAt": {
+      "$date": "2027-01-27T10:02:52.245Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000001"
+      },
+      "name": "Astana Music Hall",
+      "city": "Astana"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 16030,
+        "totalTicketCount": 444,
+        "remainingTicketCount": 433
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 39733,
+        "totalTicketCount": 540,
+        "remainingTicketCount": 537
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 12295,
+        "totalTicketCount": 529,
+        "remainingTicketCount": 529
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 11224,
+        "totalTicketCount": 615,
+        "remainingTicketCount": 615
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000020"
+    },
+    "title": "Astana Music Awards",
+    "startsAt": {
+      "$date": "2027-05-27T23:21:40.874Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000002"
+      },
+      "name": "Astana Congress Arena",
+      "city": "Astana"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 15685,
+        "totalTicketCount": 547,
+        "remainingTicketCount": 530
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 40230,
+        "totalTicketCount": 506,
+        "remainingTicketCount": 499
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000021"
+    },
+    "title": "Almaty Music Awards",
+    "startsAt": {
+      "$date": "2027-04-17T17:25:09.903Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000003"
+      },
+      "name": "Almaty Central Concert Hall",
+      "city": "Almaty"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 23699,
+        "totalTicketCount": 696,
+        "remainingTicketCount": 685
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 35357,
+        "totalTicketCount": 418,
+        "remainingTicketCount": 414
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000022"
+    },
+    "title": "Almaty Boxing Night",
+    "startsAt": {
+      "$date": "2027-05-20T09:20:00.198Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000004"
+      },
+      "name": "Almaty Event Arena",
+      "city": "Almaty"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 21976,
+        "totalTicketCount": 349,
+        "remainingTicketCount": 343
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 45113,
+        "totalTicketCount": 619,
+        "remainingTicketCount": 619
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 12391,
+        "totalTicketCount": 626,
+        "remainingTicketCount": 626
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000023"
+    },
+    "title": "Shymkent Stand-up Evening",
+    "startsAt": {
+      "$date": "2027-04-05T03:34:02.757Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000005"
+      },
+      "name": "Shymkent Drama Theatre",
+      "city": "Shymkent"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 17862,
+        "totalTicketCount": 395,
+        "remainingTicketCount": 391
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 38273,
+        "totalTicketCount": 329,
+        "remainingTicketCount": 328
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000024"
+    },
+    "title": "Karaganda Music Awards",
+    "startsAt": {
+      "$date": "2027-04-18T03:35:20.637Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000006"
+      },
+      "name": "Karaganda Concert Palace",
+      "city": "Karaganda"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 22731,
+        "totalTicketCount": 510,
+        "remainingTicketCount": 510
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 40707,
+        "totalTicketCount": 548,
+        "remainingTicketCount": 548
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000025"
+    },
+    "title": "Aktobe Boxing Night",
+    "startsAt": {
+      "$date": "2027-05-27T13:49:26.564Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000007"
+      },
+      "name": "Aktobe Philharmonic Hall",
+      "city": "Aktobe"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 23702,
+        "totalTicketCount": 518,
+        "remainingTicketCount": 518
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 46015,
+        "totalTicketCount": 389,
+        "remainingTicketCount": 389
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 9273,
+        "totalTicketCount": 485,
+        "remainingTicketCount": 485
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 8602,
+        "totalTicketCount": 502,
+        "remainingTicketCount": 502
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000026"
+    },
+    "title": "Atyrau Ballet Evening",
+    "startsAt": {
+      "$date": "2027-04-25T21:19:43.136Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000008"
+      },
+      "name": "Atyrau Sports Arena",
+      "city": "Atyrau"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 18718,
+        "totalTicketCount": 555,
+        "remainingTicketCount": 555
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 41701,
+        "totalTicketCount": 596,
+        "remainingTicketCount": 596
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 9190,
+        "totalTicketCount": 571,
+        "remainingTicketCount": 571
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 6715,
+        "totalTicketCount": 353,
+        "remainingTicketCount": 353
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000027"
+    },
+    "title": "Aktau Theatre Premiere",
+    "startsAt": {
+      "$date": "2027-02-26T16:55:20.735Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000009"
+      },
+      "name": "Aktau Seaside Theatre",
+      "city": "Aktau"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 22148,
+        "totalTicketCount": 600,
+        "remainingTicketCount": 600
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 45340,
+        "totalTicketCount": 437,
+        "remainingTicketCount": 437
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000028"
+    },
+    "title": "Pavlodar Family Circus Show",
+    "startsAt": {
+      "$date": "2027-03-12T19:18:42.459Z"
+    },
+    "status": "published",
+    "venue": {
+      "venueId": {
+        "$oid": "00000000000000000000000a"
+      },
+      "name": "Pavlodar Central Arena",
+      "city": "Pavlodar"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 19781,
+        "totalTicketCount": 322,
+        "remainingTicketCount": 322
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 52804,
+        "totalTicketCount": 689,
+        "remainingTicketCount": 689
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 10975,
+        "totalTicketCount": 345,
+        "remainingTicketCount": 345
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000029"
+    },
+    "title": "Astana Boxing Night",
+    "startsAt": {
+      "$date": "2026-10-09T00:55:57.504Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000001"
+      },
+      "name": "Astana Music Hall",
+      "city": "Astana"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 17705,
+        "totalTicketCount": 583,
+        "remainingTicketCount": 567
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 52043,
+        "totalTicketCount": 395,
+        "remainingTicketCount": 382
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 10701,
+        "totalTicketCount": 570,
+        "remainingTicketCount": 570
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 7736,
+        "totalTicketCount": 496,
+        "remainingTicketCount": 496
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000002a"
+    },
+    "title": "Astana Ballet Evening",
+    "startsAt": {
+      "$date": "2026-12-17T01:50:33.747Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000002"
+      },
+      "name": "Astana Congress Arena",
+      "city": "Astana"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 18057,
+        "totalTicketCount": 595,
+        "remainingTicketCount": 583
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 46236,
+        "totalTicketCount": 576,
+        "remainingTicketCount": 576
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 13658,
+        "totalTicketCount": 347,
+        "remainingTicketCount": 345
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 10691,
+        "totalTicketCount": 330,
+        "remainingTicketCount": 324
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000002b"
+    },
+    "title": "Almaty Ballet Evening",
+    "startsAt": {
+      "$date": "2026-11-15T01:22:59.667Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000003"
+      },
+      "name": "Almaty Central Concert Hall",
+      "city": "Almaty"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 16929,
+        "totalTicketCount": 390,
+        "remainingTicketCount": 364
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 52289,
+        "totalTicketCount": 414,
+        "remainingTicketCount": 401
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000002c"
+    },
+    "title": "Almaty Theatre Premiere",
+    "startsAt": {
+      "$date": "2026-09-02T09:28:27.961Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000004"
+      },
+      "name": "Almaty Event Arena",
+      "city": "Almaty"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 22899,
+        "totalTicketCount": 464,
+        "remainingTicketCount": 455
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 41814,
+        "totalTicketCount": 659,
+        "remainingTicketCount": 651
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 11491,
+        "totalTicketCount": 391,
+        "remainingTicketCount": 391
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 11329,
+        "totalTicketCount": 636,
+        "remainingTicketCount": 633
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000002d"
+    },
+    "title": "Shymkent Music Awards",
+    "startsAt": {
+      "$date": "2026-11-01T18:14:31.566Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000005"
+      },
+      "name": "Shymkent Drama Theatre",
+      "city": "Shymkent"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 21732,
+        "totalTicketCount": 568,
+        "remainingTicketCount": 524
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 37073,
+        "totalTicketCount": 421,
+        "remainingTicketCount": 413
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 10878,
+        "totalTicketCount": 685,
+        "remainingTicketCount": 685
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000002e"
+    },
+    "title": "Karaganda Boxing Night",
+    "startsAt": {
+      "$date": "2026-12-11T10:23:33.228Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000006"
+      },
+      "name": "Karaganda Concert Palace",
+      "city": "Karaganda"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 18851,
+        "totalTicketCount": 447,
+        "remainingTicketCount": 421
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 41118,
+        "totalTicketCount": 352,
+        "remainingTicketCount": 345
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 12755,
+        "totalTicketCount": 660,
+        "remainingTicketCount": 658
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000002f"
+    },
+    "title": "Aktobe Ballet Evening",
+    "startsAt": {
+      "$date": "2026-09-08T22:02:07.722Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000007"
+      },
+      "name": "Aktobe Philharmonic Hall",
+      "city": "Aktobe"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 22610,
+        "totalTicketCount": 467,
+        "remainingTicketCount": 459
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 36041,
+        "totalTicketCount": 399,
+        "remainingTicketCount": 392
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000030"
+    },
+    "title": "Atyrau Theatre Premiere",
+    "startsAt": {
+      "$date": "2026-11-23T20:46:27.800Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000008"
+      },
+      "name": "Atyrau Sports Arena",
+      "city": "Atyrau"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 24878,
+        "totalTicketCount": 668,
+        "remainingTicketCount": 646
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 41786,
+        "totalTicketCount": 665,
+        "remainingTicketCount": 650
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000031"
+    },
+    "title": "Aktau Family Circus Show",
+    "startsAt": {
+      "$date": "2026-11-12T23:26:45.724Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000009"
+      },
+      "name": "Aktau Seaside Theatre",
+      "city": "Aktau"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 17575,
+        "totalTicketCount": 460,
+        "remainingTicketCount": 437
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 59312,
+        "totalTicketCount": 558,
+        "remainingTicketCount": 552
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000032"
+    },
+    "title": "Pavlodar Indie Music Night",
+    "startsAt": {
+      "$date": "2026-12-10T02:39:35.164Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "00000000000000000000000a"
+      },
+      "name": "Pavlodar Central Arena",
+      "city": "Pavlodar"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 20780,
+        "totalTicketCount": 412,
+        "remainingTicketCount": 398
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 44793,
+        "totalTicketCount": 544,
+        "remainingTicketCount": 527
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000033"
+    },
+    "title": "Astana Theatre Premiere",
+    "startsAt": {
+      "$date": "2026-09-10T19:46:30.056Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000001"
+      },
+      "name": "Astana Music Hall",
+      "city": "Astana"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 23349,
+        "totalTicketCount": 484,
+        "remainingTicketCount": 360
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 42267,
+        "totalTicketCount": 698,
+        "remainingTicketCount": 604
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 12514,
+        "totalTicketCount": 540,
+        "remainingTicketCount": 517
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000034"
+    },
+    "title": "Astana Family Circus Show",
+    "startsAt": {
+      "$date": "2026-09-12T12:11:06.478Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000002"
+      },
+      "name": "Astana Congress Arena",
+      "city": "Astana"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 16739,
+        "totalTicketCount": 632,
+        "remainingTicketCount": 626
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 36629,
+        "totalTicketCount": 343,
+        "remainingTicketCount": 335
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 13632,
+        "totalTicketCount": 389,
+        "remainingTicketCount": 387
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000035"
+    },
+    "title": "Almaty Family Circus Show",
+    "startsAt": {
+      "$date": "2026-12-01T11:53:12.783Z"
+    },
+    "status": "finished",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000003"
+      },
+      "name": "Almaty Central Concert Hall",
+      "city": "Almaty"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 16099,
+        "totalTicketCount": 514,
+        "remainingTicketCount": 491
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 45669,
+        "totalTicketCount": 647,
+        "remainingTicketCount": 639
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000036"
+    },
+    "title": "Almaty Indie Music Night",
+    "startsAt": {
+      "$date": "2027-03-19T20:20:12.404Z"
+    },
+    "status": "cancelled",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000004"
+      },
+      "name": "Almaty Event Arena",
+      "city": "Almaty"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 21856,
+        "totalTicketCount": 660,
+        "remainingTicketCount": 660
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 38027,
+        "totalTicketCount": 522,
+        "remainingTicketCount": 522
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 10485,
+        "totalTicketCount": 562,
+        "remainingTicketCount": 562
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000037"
+    },
+    "title": "Shymkent Boxing Night",
+    "startsAt": {
+      "$date": "2027-01-27T06:50:41.464Z"
+    },
+    "status": "cancelled",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000005"
+      },
+      "name": "Shymkent Drama Theatre",
+      "city": "Shymkent"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 24021,
+        "totalTicketCount": 505,
+        "remainingTicketCount": 505
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 35545,
+        "totalTicketCount": 629,
+        "remainingTicketCount": 629
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 10446,
+        "totalTicketCount": 626,
+        "remainingTicketCount": 626
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000038"
+    },
+    "title": "Karaganda Ballet Evening",
+    "startsAt": {
+      "$date": "2027-01-06T06:00:49.681Z"
+    },
+    "status": "cancelled",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000006"
+      },
+      "name": "Karaganda Concert Palace",
+      "city": "Karaganda"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 18835,
+        "totalTicketCount": 398,
+        "remainingTicketCount": 398
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 45482,
+        "totalTicketCount": 556,
+        "remainingTicketCount": 556
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 13719,
+        "totalTicketCount": 336,
+        "remainingTicketCount": 336
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000039"
+    },
+    "title": "Aktobe Theatre Premiere",
+    "startsAt": {
+      "$date": "2027-02-14T18:11:21.749Z"
+    },
+    "status": "cancelled",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000007"
+      },
+      "name": "Aktobe Philharmonic Hall",
+      "city": "Aktobe"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 18491,
+        "totalTicketCount": 375,
+        "remainingTicketCount": 375
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 48025,
+        "totalTicketCount": 532,
+        "remainingTicketCount": 532
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 13362,
+        "totalTicketCount": 333,
+        "remainingTicketCount": 333
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 8217,
+        "totalTicketCount": 667,
+        "remainingTicketCount": 667
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000003a"
+    },
+    "title": "Atyrau Family Circus Show",
+    "startsAt": {
+      "$date": "2026-11-07T08:23:12.892Z"
+    },
+    "status": "cancelled",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000008"
+      },
+      "name": "Atyrau Sports Arena",
+      "city": "Atyrau"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 21539,
+        "totalTicketCount": 508,
+        "remainingTicketCount": 508
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 48853,
+        "totalTicketCount": 674,
+        "remainingTicketCount": 674
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 9504,
+        "totalTicketCount": 434,
+        "remainingTicketCount": 434
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000003b"
+    },
+    "title": "Aktau Indie Music Night",
+    "startsAt": {
+      "$date": "2027-02-28T07:21:08.077Z"
+    },
+    "status": "cancelled",
+    "venue": {
+      "venueId": {
+        "$oid": "000000000000000000000009"
+      },
+      "name": "Aktau Seaside Theatre",
+      "city": "Aktau"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 19915,
+        "totalTicketCount": 308,
+        "remainingTicketCount": 308
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 50337,
+        "totalTicketCount": 409,
+        "remainingTicketCount": 409
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 13447,
+        "totalTicketCount": 421,
+        "remainingTicketCount": 421
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 6002,
+        "totalTicketCount": 569,
+        "remainingTicketCount": 569
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000003c"
+    },
+    "title": "Pavlodar Dance Show",
+    "startsAt": {
+      "$date": "2026-11-04T19:10:19.563Z"
+    },
+    "status": "cancelled",
+    "venue": {
+      "venueId": {
+        "$oid": "00000000000000000000000a"
+      },
+      "name": "Pavlodar Central Arena",
+      "city": "Pavlodar"
+    },
+    "ticketTiers": [
+      {
+        "tierId": "standard",
+        "name": "Standard",
+        "priceKzt": 24187,
+        "totalTicketCount": 371,
+        "remainingTicketCount": 371
+      },
+      {
+        "tierId": "vip",
+        "name": "VIP",
+        "priceKzt": 46208,
+        "totalTicketCount": 319,
+        "remainingTicketCount": 319
+      },
+      {
+        "tierId": "fan",
+        "name": "Fan Zone",
+        "priceKzt": 12703,
+        "totalTicketCount": 604,
+        "remainingTicketCount": 604
+      },
+      {
+        "tierId": "balcony",
+        "name": "Balcony",
+        "priceKzt": 9918,
+        "totalTicketCount": 408,
+        "remainingTicketCount": 408
+      }
+    ]
+  }
+]
