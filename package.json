@@ -1,0 +1,8 @@
+{
+  "name": "event-ticketing-database",
+  "private": true,
+  "dependencies": {
+    "@faker-js/faker": "10.6.0",
+    "mongodb": "8.0.0"
+  }
+}
