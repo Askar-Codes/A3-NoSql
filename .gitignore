@@ -2,10 +2,20 @@
 defense_ru.md
 assignment.docx
 assignment.docx.docx
+midterm.docx
+midterm.docx.docx
+.env
+
+# Node.js
+node_modules/
 
 # Temporary and build files
 _build_tmp.pdf
 report/_build_tmp.pdf
+report/midterm/_build_tmp.pdf
+report/midterm/_shots/
+report/midterm/shots/
+report/midterm/report.html
 *.tmp
 *.log
 ~$*
